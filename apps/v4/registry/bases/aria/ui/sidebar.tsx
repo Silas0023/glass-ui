@@ -172,7 +172,7 @@ function Sidebar({
       <div
         data-slot="sidebar"
         className={cn(
-          "flex h-full w-(--sidebar-width) flex-col bg-sidebar text-sidebar-foreground",
+          "cn-sidebar-collapsible-none flex h-full w-(--sidebar-width) flex-col bg-sidebar text-sidebar-foreground",
           className
         )}
         {...props}
@@ -191,7 +191,7 @@ function Sidebar({
         data-sidebar="sidebar"
         data-slot="sidebar"
         data-mobile="true"
-        className="w-(--sidebar-width) bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden"
+        className="cn-sidebar-mobile w-(--sidebar-width) bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden"
         style={
           {
             "--sidebar-width": SIDEBAR_WIDTH_MOBILE,

@@ -185,6 +185,39 @@ export const STYLES = [
       </svg>
     ),
   },
+  {
+    name: "glass",
+    title: "Glass",
+    description: "Liquid glass. Translucent, with lit edges.",
+    icon: (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="128"
+        height="128"
+        viewBox="0 0 24 24"
+        fill="none"
+        role="img"
+        color="currentColor"
+      >
+        <rect
+          x="3"
+          y="6"
+          width="18"
+          height="12"
+          rx="6"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinejoin="round"
+        ></rect>
+        <path
+          d="M7.5 10.5C8.1 9.6 9 9 10.5 9"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        ></path>
+      </svg>
+    ),
+  },
 ] as const
 
 export type Style = (typeof STYLES)[number]

@@ -10,6 +10,7 @@ import { BASE_COLORS, type BaseColor } from "@/registry/base-colors"
 import { BASES, type Base } from "@/registry/bases"
 import { bodyFonts, fonts, headingFonts } from "@/registry/fonts"
 import { STYLES, type Style } from "@/registry/styles"
+import { GLASS_CSS } from "@/registry/styles/glass-css"
 import { THEMES, type Theme } from "@/registry/themes"
 
 const SHADCN_VERSION = "latest"
@@ -632,6 +633,61 @@ export const PRESETS: Preset[] = [
     menuColor: "default",
     radius: "default",
   },
+  // Glass.
+  {
+    name: "radix-glass",
+    title: "Glass (Radix)",
+    description: "Glass / Lucide / Inter",
+    base: "radix",
+    style: "glass",
+    baseColor: "neutral",
+    theme: "neutral",
+    chartColor: "neutral",
+    iconLibrary: "lucide",
+    font: "inter",
+    fontHeading: "inherit",
+    item: "Item",
+    rtl: false,
+    menuAccent: "subtle",
+    menuColor: "default",
+    radius: "default",
+  },
+  {
+    name: "base-glass",
+    title: "Glass (Base)",
+    description: "Glass / Lucide / Inter",
+    base: "base",
+    style: "glass",
+    baseColor: "neutral",
+    theme: "neutral",
+    chartColor: "neutral",
+    iconLibrary: "lucide",
+    font: "inter",
+    fontHeading: "inherit",
+    item: "Item",
+    rtl: false,
+    menuAccent: "subtle",
+    menuColor: "default",
+    radius: "default",
+  },
+  {
+    name: "aria-glass",
+    title: "Glass (Aria)",
+    description: "Glass / Lucide / Inter",
+    base: "aria",
+    style: "glass",
+    baseColor: "neutral",
+    theme: "neutral",
+    chartColor: "neutral",
+    iconLibrary: "lucide",
+    font: "inter",
+    fontHeading: "inherit",
+    item: "Item",
+    rtl: false,
+    menuAccent: "subtle",
+    menuColor: "default",
+    radius: "default",
+  },
 ]
 
 export function getThemesForBaseColor(baseColorName: string) {
@@ -854,6 +910,7 @@ export function buildRegistryBase(config: DesignSystemConfig) {
           },
         }),
       },
+      ...(config.style === "glass" && GLASS_CSS),
     },
     ...(config.rtl && {
       docs: `To learn how to set up the RTL provider and fonts for your app, see https://ui.shadcn.com/docs/rtl/${config.template === "next-monorepo" ? "next" : (config.template ?? "next")}`,

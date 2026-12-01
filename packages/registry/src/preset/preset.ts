@@ -38,6 +38,7 @@ export const PRESET_STYLES = [
   "luma",
   "sera",
   "rhea",
+  "glass",
 ] as const
 
 export const PRESET_BASE_COLORS = [

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 
 import { siteConfig } from "@/lib/config"
 import { absoluteUrl } from "@/lib/utils"
+import { GlassRefraction } from "@/components/glass-refraction"
 import { TailwindIndicator } from "@/components/tailwind-indicator"
 import { Toaster as BaseToaster } from "@/registry/bases/base/ui/toast"
 import { BASES, type Base } from "@/registry/config"
@@ -131,7 +132,7 @@ export default async function BlockPage({
   }
 
   return (
-    <div className="relative bg-background">
+    <div data-slot="preview-root" className="relative bg-background">
       <PreventScrollOnFocusScript />
       <PreviewStyle />
       <ActionMenuScript />
@@ -139,6 +140,7 @@ export default async function BlockPage({
       <RandomizeScript />
       <HistoryScript />
       <DarkModeScript />
+      <GlassRefraction />
       <DesignSystemProvider>
         <Component />
       </DesignSystemProvider>
