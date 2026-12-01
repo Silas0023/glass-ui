@@ -148,7 +148,7 @@ export const init = new Command()
   .option("-y, --yes", "skip confirmation prompt.", true)
   .option(
     "-d, --defaults",
-    "use default configuration: --template=next --preset=base-nova",
+    "use default configuration: --template=next --preset=base-glass",
     false
   )
   .option("-f, --force", "force overwrite of existing configuration.", false)
