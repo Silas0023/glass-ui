@@ -9,7 +9,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/radix-rhea/ui/trace"
+} from "@/styles/radix-glass/ui/trace"
 
 const steps = [
   "Add a dark variant to the theme tokens",

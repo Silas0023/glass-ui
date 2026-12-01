@@ -9,13 +9,13 @@ import {
   CodeBlockHeader,
   CodeBlockLine,
   CodeBlockTitle,
-} from "@/styles/aria-rhea/ui/code-block"
+} from "@/styles/aria-glass/ui/code-block"
 import {
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "@/styles/aria-rhea/ui/tabs"
+} from "@/styles/aria-glass/ui/tabs"
 
 const files = [
   {

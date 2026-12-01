@@ -1,4 +1,4 @@
-import { Button } from "@/styles/aria-nova/ui/button"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Empty,
   EmptyContent,
@@ -6,8 +6,8 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@/styles/aria-nova/ui/empty"
-import { Spinner } from "@/styles/aria-nova/ui/spinner"
+} from "@/styles/aria-glass/ui/empty"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export function SpinnerEmpty() {
   return (

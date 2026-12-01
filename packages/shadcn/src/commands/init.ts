@@ -503,7 +503,7 @@ export const init = new Command()
       if (options.defaults && !components.some(isUrl)) {
         const initUrl = resolveInitUrl(
           {
-            ...DEFAULT_PRESETS.nova,
+            ...DEFAULT_PRESETS.glass,
             base: resolvedBase,
             rtl: options.rtl ?? false,
           },
@@ -951,7 +951,7 @@ async function promptForConfig(defaultConfig: Config | null = null) {
   )
 
   return rawConfigSchema.parse({
-    $schema: "https://ui.shadcn.com/schema.json",
+    $schema: "https://glass-ui-kit.vercel.app/schema.json",
     style: options.style,
     tailwind: {
       config: options.tailwindConfig,

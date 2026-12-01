@@ -84,10 +84,10 @@ export function DirectoryAddProvider({
   const commands = React.useMemo(() => {
     if (!selectedRegistry) return null
     return {
-      pnpm: `pnpm dlx shadcn@latest registry add ${selectedRegistry.name}`,
-      npm: `npx shadcn@latest registry add ${selectedRegistry.name}`,
-      yarn: `yarn dlx shadcn@latest registry add ${selectedRegistry.name}`,
-      bun: `bunx --bun shadcn@latest registry add ${selectedRegistry.name}`,
+      pnpm: `pnpm dlx glassui@latest registry add ${selectedRegistry.name}`,
+      npm: `npx glassui@latest registry add ${selectedRegistry.name}`,
+      yarn: `yarn dlx glassui@latest registry add ${selectedRegistry.name}`,
+      bun: `bunx --bun glassui@latest registry add ${selectedRegistry.name}`,
     }
   }, [selectedRegistry])
 

@@ -1,9 +1,9 @@
-import { Button } from "@/styles/radix-nova/ui/button"
+import { Button } from "@/styles/radix-glass/ui/button"
 import {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "@/styles/radix-nova/ui/hover-card"
+} from "@/styles/radix-glass/ui/hover-card"
 
 export default function HoverCardDemo() {
   return (

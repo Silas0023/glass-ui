@@ -1,11 +1,11 @@
-import { Button } from "@/styles/radix-nova/ui/button"
-import { ButtonGroup } from "@/styles/radix-nova/ui/button-group"
-import { Kbd, KbdGroup } from "@/styles/radix-nova/ui/kbd"
+import { Button } from "@/styles/radix-glass/ui/button"
+import { ButtonGroup } from "@/styles/radix-glass/ui/button-group"
+import { Kbd, KbdGroup } from "@/styles/radix-glass/ui/kbd"
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@/styles/radix-nova/ui/tooltip"
+} from "@/styles/radix-glass/ui/tooltip"
 
 export default function KbdTooltip() {
   return (

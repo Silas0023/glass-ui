@@ -2,8 +2,8 @@ import {
   Field,
   FieldDescription,
   FieldLabel,
-} from "@/styles/aria-nova/ui/field"
-import { Input } from "@/styles/aria-nova/ui/input"
+} from "@/styles/aria-glass/ui/field"
+import { Input } from "@/styles/aria-glass/ui/input"
 
 export function InputInvalid() {
   return (

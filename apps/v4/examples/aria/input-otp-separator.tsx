@@ -3,7 +3,7 @@ import {
   InputOTPGroup,
   InputOTPSeparator,
   InputOTPSlot,
-} from "@/styles/aria-nova/ui/input-otp"
+} from "@/styles/aria-glass/ui/input-otp"
 
 export default function InputOTPWithSeparator() {
   return (

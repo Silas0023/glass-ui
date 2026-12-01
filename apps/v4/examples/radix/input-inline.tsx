@@ -1,6 +1,6 @@
-import { Button } from "@/styles/radix-nova/ui/button"
-import { Field } from "@/styles/radix-nova/ui/field"
-import { Input } from "@/styles/radix-nova/ui/input"
+import { Button } from "@/styles/radix-glass/ui/button"
+import { Field } from "@/styles/radix-glass/ui/field"
+import { Input } from "@/styles/radix-glass/ui/input"
 
 export function InputInline() {
   return (

@@ -10,7 +10,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 export function TraceLink() {
   return (

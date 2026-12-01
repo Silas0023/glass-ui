@@ -1,7 +1,7 @@
 "use client"
 
 import { useHighlightedCode } from "@/registry/bases/aria/hooks/use-highlighted-code"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -10,8 +10,8 @@ import {
   CodeBlockHeader,
   CodeBlockLine,
   CodeBlockTitle,
-} from "@/styles/aria-rhea/ui/code-block"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/code-block"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 
 const code = `import { streamText } from "ai"
 

@@ -1,6 +1,6 @@
-import { Button } from "@/styles/aria-nova/ui/button"
-import { Field } from "@/styles/aria-nova/ui/field"
-import { Input } from "@/styles/aria-nova/ui/input"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Field } from "@/styles/aria-glass/ui/field"
+import { Input } from "@/styles/aria-glass/ui/input"
 
 export function InputInline() {
   return (

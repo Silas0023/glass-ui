@@ -5,10 +5,10 @@ import { useChat } from "@ai-sdk/react"
 import type { UIMessage } from "ai"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { Marker, MarkerContent } from "@/styles/aria-rhea/ui/marker"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Marker, MarkerContent } from "@/styles/aria-glass/ui/marker"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 
 type ChatMessage = UIMessage<
   unknown,

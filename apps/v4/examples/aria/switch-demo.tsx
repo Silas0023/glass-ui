@@ -1,5 +1,5 @@
-import { Label } from "@/styles/aria-nova/ui/label"
-import { Switch } from "@/styles/aria-nova/ui/switch"
+import { Label } from "@/styles/aria-glass/ui/label"
+import { Switch } from "@/styles/aria-glass/ui/switch"
 
 export function SwitchDemo() {
   return (

@@ -10,8 +10,8 @@ import {
 
 import { createChat, getMessageText } from "@/lib/ai"
 import { useHighlightedCode } from "@/registry/bases/base/hooks/use-highlighted-code"
-import { Bubble, BubbleContent } from "@/styles/base-rhea/ui/bubble"
-import { Button } from "@/styles/base-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/base-glass/ui/bubble"
+import { Button } from "@/styles/base-glass/ui/button"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -20,8 +20,8 @@ import {
   CodeBlockHeader,
   CodeBlockLine,
   CodeBlockTitle,
-} from "@/styles/base-rhea/ui/code-block"
-import { Message, MessageContent } from "@/styles/base-rhea/ui/message"
+} from "@/styles/base-glass/ui/code-block"
+import { Message, MessageContent } from "@/styles/base-glass/ui/message"
 
 const response = `Wrap the value in a \`useDebounce\` hook. It returns the latest value once it stops changing for \`delay\` milliseconds.
 

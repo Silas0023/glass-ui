@@ -2,7 +2,7 @@ import {
   NativeSelect,
   NativeSelectOptGroup,
   NativeSelectOption,
-} from "@/styles/aria-nova/ui/native-select"
+} from "@/styles/aria-glass/ui/native-select"
 
 export default function NativeSelectGroups() {
   return (

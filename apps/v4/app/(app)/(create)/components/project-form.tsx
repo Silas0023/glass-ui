@@ -164,10 +164,10 @@ export function ProjectForm({
           bun: `shadcn init${flags}`,
         }
       : {
-          pnpm: `pnpm dlx shadcn${SHADCN_VERSION} init${flags}`,
-          npm: `npx shadcn${SHADCN_VERSION} init${flags}`,
-          yarn: `yarn dlx shadcn${SHADCN_VERSION} init${flags}`,
-          bun: `bunx --bun shadcn${SHADCN_VERSION} init${flags}`,
+          pnpm: `pnpm dlx glassui${SHADCN_VERSION} init${flags}`,
+          npm: `npx glassui${SHADCN_VERSION} init${flags}`,
+          yarn: `yarn dlx glassui${SHADCN_VERSION} init${flags}`,
+          bun: `bunx --bun glassui${SHADCN_VERSION} init${flags}`,
         }
   }, [
     framework,
@@ -198,10 +198,10 @@ export function ProjectForm({
           bun: `shadcn apply${flags}`,
         }
       : {
-          pnpm: `pnpm dlx shadcn${SHADCN_VERSION} apply${flags}`,
-          npm: `npx shadcn${SHADCN_VERSION} apply${flags}`,
-          yarn: `yarn dlx shadcn${SHADCN_VERSION} apply${flags}`,
-          bun: `bunx --bun shadcn${SHADCN_VERSION} apply${flags}`,
+          pnpm: `pnpm dlx glassui${SHADCN_VERSION} apply${flags}`,
+          npm: `npx glassui${SHADCN_VERSION} apply${flags}`,
+          yarn: `yarn dlx glassui${SHADCN_VERSION} apply${flags}`,
+          bun: `bunx --bun glassui${SHADCN_VERSION} apply${flags}`,
         }
   }, [applyMode, presetCode])
 

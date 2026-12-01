@@ -20,30 +20,30 @@ import { motion, useReducedMotion } from "motion/react"
 import { createChat, getMessageText } from "@/lib/ai"
 import { MESSAGE_ANIMATIONS } from "@/lib/message-animations"
 import { Markdown } from "@/components/markdown"
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
-import { Button } from "@/styles/radix-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/radix-rhea/ui/code-block"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
+import { Button } from "@/styles/radix-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/radix-glass/ui/code-block"
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/styles/radix-rhea/ui/dropdown-menu"
+} from "@/styles/radix-glass/ui/dropdown-menu"
 import {
   Empty,
   EmptyDescription,
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@/styles/radix-rhea/ui/empty"
+} from "@/styles/radix-glass/ui/empty"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupTextarea,
-} from "@/styles/radix-rhea/ui/input-group"
-import { Message, MessageContent } from "@/styles/radix-rhea/ui/message"
+} from "@/styles/radix-glass/ui/input-group"
+import { Message, MessageContent } from "@/styles/radix-glass/ui/message"
 import {
   MessageScroller,
   MessageScrollerButton,
@@ -51,12 +51,12 @@ import {
   MessageScrollerItem,
   MessageScrollerProvider,
   MessageScrollerViewport,
-} from "@/styles/radix-rhea/ui/message-scroller"
+} from "@/styles/radix-glass/ui/message-scroller"
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@/styles/radix-rhea/ui/tooltip"
+} from "@/styles/radix-glass/ui/tooltip"
 import {
   Trace,
   TraceCollapsible,
@@ -65,7 +65,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/radix-rhea/ui/trace"
+} from "@/styles/radix-glass/ui/trace"
 
 type ChatMessage = UIMessage<
   unknown,

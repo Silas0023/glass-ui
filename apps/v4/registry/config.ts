@@ -173,7 +173,7 @@ export type DesignSystemConfig = z.infer<typeof designSystemConfigSchema>
 
 export const DEFAULT_CONFIG: DesignSystemConfig = {
   base: "base",
-  style: "nova",
+  style: "glass",
   baseColor: "neutral",
   theme: "neutral",
   chartColor: "neutral",

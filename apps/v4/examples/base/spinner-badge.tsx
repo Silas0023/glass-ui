@@ -1,5 +1,5 @@
-import { Badge } from "@/styles/base-nova/ui/badge"
-import { Spinner } from "@/styles/base-nova/ui/spinner"
+import { Badge } from "@/styles/base-glass/ui/badge"
+import { Spinner } from "@/styles/base-glass/ui/spinner"
 
 export function SpinnerBadge() {
   return (

@@ -4,7 +4,7 @@ import {
   AvatarGroup,
   AvatarGroupCount,
   AvatarImage,
-} from "@/styles/aria-nova/ui/avatar"
+} from "@/styles/aria-glass/ui/avatar"
 
 export function AvatarGroupCountExample() {
   return (

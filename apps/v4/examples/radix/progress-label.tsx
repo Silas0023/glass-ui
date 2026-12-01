@@ -1,5 +1,5 @@
-import { Field, FieldLabel } from "@/styles/radix-nova/ui/field"
-import { Progress } from "@/styles/radix-nova/ui/progress"
+import { Field, FieldLabel } from "@/styles/radix-glass/ui/field"
+import { Progress } from "@/styles/radix-glass/ui/progress"
 
 export function ProgressWithLabel() {
   return (

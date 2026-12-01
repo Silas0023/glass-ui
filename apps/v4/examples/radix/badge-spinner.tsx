@@ -1,5 +1,5 @@
-import { Badge } from "@/styles/radix-nova/ui/badge"
-import { Spinner } from "@/styles/radix-nova/ui/spinner"
+import { Badge } from "@/styles/radix-glass/ui/badge"
+import { Spinner } from "@/styles/radix-glass/ui/spinner"
 
 export function BadgeWithSpinner() {
   return (

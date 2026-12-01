@@ -6,9 +6,9 @@ import type { UIMessage } from "ai"
 import { BrainIcon } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
-import { Button } from "@/styles/radix-rhea/ui/button"
-import { Message, MessageContent } from "@/styles/radix-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
+import { Button } from "@/styles/radix-glass/ui/button"
+import { Message, MessageContent } from "@/styles/radix-glass/ui/message"
 import {
   Trace,
   TraceCollapsible,
@@ -17,7 +17,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/radix-rhea/ui/trace"
+} from "@/styles/radix-glass/ui/trace"
 
 const chat = createChat()
   .user("Why is the checkout deploy so slow?")

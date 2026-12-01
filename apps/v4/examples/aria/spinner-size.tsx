@@ -1,4 +1,4 @@
-import { Spinner } from "@/styles/aria-nova/ui/spinner"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export function SpinnerSize() {
   return (

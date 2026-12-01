@@ -15,8 +15,8 @@ import {
   AttachmentDescription,
   AttachmentMedia,
   AttachmentTitle,
-} from "@/styles/radix-rhea/ui/attachment"
-import { Spinner } from "@/styles/radix-rhea/ui/spinner"
+} from "@/styles/radix-glass/ui/attachment"
+import { Spinner } from "@/styles/radix-glass/ui/spinner"
 
 export function AttachmentStates() {
   return (

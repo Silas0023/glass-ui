@@ -11,8 +11,8 @@ import {
   AlertDialogMedia,
   AlertDialogTitle,
   AlertDialogTrigger,
-} from "@/styles/radix-nova/ui/alert-dialog"
-import { Button } from "@/styles/radix-nova/ui/button"
+} from "@/styles/radix-glass/ui/alert-dialog"
+import { Button } from "@/styles/radix-glass/ui/button"
 
 export function AlertDialogDestructive() {
   return (

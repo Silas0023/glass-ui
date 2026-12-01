@@ -5,10 +5,10 @@ import type { UIDataTypes, UIMessage } from "ai"
 import { TerminalIcon } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/aria-rhea/ui/code-block"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/aria-glass/ui/code-block"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 import {
   Trace,
   TraceCollapsible,
@@ -17,7 +17,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 type ChatMessage = UIMessage<
   unknown,

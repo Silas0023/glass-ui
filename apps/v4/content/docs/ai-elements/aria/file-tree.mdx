@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="file-tree-demo"
   previewClassName="h-auto"
 />
@@ -26,7 +26,7 @@ File Tree is built with the [Collapsible](/docs/components/aria/collapsible) and
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add collapsible button
+npx glassui@latest add collapsible button
 ```
 
 </TabsContent>
@@ -38,7 +38,7 @@ npx shadcn@latest add collapsible button
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible button
+npx glassui@latest add collapsible button
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -46,7 +46,7 @@ npx shadcn@latest add collapsible button
 <ComponentSource
   name="collapsible"
   title="components/ui/collapsible.tsx"
-  styleName="aria-rhea"
+  styleName="aria-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -110,7 +110,7 @@ Migrate components/ai-elements/file-tree.tsx from AI SDK Elements to the shadcn/
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add collapsible button
+1. Install the components: npx glassui@latest add collapsible button
 2. Read https://ui.shadcn.com/docs/ai-elements/aria/file-tree.md and build File Tree the same way.
 3. Rebuild each part:
    - FileTreeFolder renders a Collapsible. Its trigger is a Button with slot="trigger", variant="ghost", size="sm" and className="w-full justify-start", and its children go in a CollapsibleContent.

@@ -11,14 +11,14 @@ import {
 } from "lucide-react"
 
 import { Markdown } from "@/components/markdown"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Message,
   MessageContent,
   MessageFooter,
-} from "@/styles/aria-rhea/ui/message"
-import { Tooltip, TooltipTrigger } from "@/styles/aria-rhea/ui/tooltip"
+} from "@/styles/aria-glass/ui/message"
+import { Tooltip, TooltipTrigger } from "@/styles/aria-glass/ui/tooltip"
 
 const reply = `Install Dialog, then open it from the gear button in \`site-header.tsx\`.
 

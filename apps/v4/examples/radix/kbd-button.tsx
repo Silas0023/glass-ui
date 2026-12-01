@@ -1,5 +1,5 @@
-import { Button } from "@/styles/radix-nova/ui/button"
-import { Kbd } from "@/styles/radix-nova/ui/kbd"
+import { Button } from "@/styles/radix-glass/ui/button"
+import { Kbd } from "@/styles/radix-glass/ui/kbd"
 
 export default function KbdButton() {
   return (

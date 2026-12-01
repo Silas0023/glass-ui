@@ -3,8 +3,8 @@ import {
   AlertAction,
   AlertDescription,
   AlertTitle,
-} from "@/styles/radix-nova/ui/alert"
-import { Button } from "@/styles/radix-nova/ui/button"
+} from "@/styles/radix-glass/ui/alert"
+import { Button } from "@/styles/radix-glass/ui/button"
 
 export default function AlertActionExample() {
   return (

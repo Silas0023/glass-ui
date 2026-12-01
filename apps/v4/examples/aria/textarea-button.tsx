@@ -1,5 +1,5 @@
-import { Button } from "@/styles/aria-nova/ui/button"
-import { Textarea } from "@/styles/aria-nova/ui/textarea"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Textarea } from "@/styles/aria-glass/ui/textarea"
 
 export function TextareaButton() {
   return (

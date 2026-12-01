@@ -7,7 +7,7 @@ import {
   ItemGroup,
   ItemHeader,
   ItemTitle,
-} from "@/styles/aria-nova/ui/item"
+} from "@/styles/aria-glass/ui/item"
 
 const models = [
   {

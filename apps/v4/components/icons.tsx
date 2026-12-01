@@ -5,28 +5,33 @@ type IconProps = React.HTMLAttributes<SVGElement>
 export const Icons = {
   logo: (props: IconProps) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" {...props}>
-      <rect width="256" height="256" fill="none" />
-      <line
-        x1="208"
-        y1="128"
-        x2="128"
-        y2="208"
-        fill="none"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="32"
+      <defs>
+        <linearGradient id="glass-ui-logo-orb" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#7aa7ff" />
+          <stop offset="0.55" stopColor="#b78cff" />
+          <stop offset="1" stopColor="#ff8fb3" />
+        </linearGradient>
+      </defs>
+      <circle cx="96" cy="96" r="60" fill="url(#glass-ui-logo-orb)" />
+      <rect
+        x="88"
+        y="88"
+        width="120"
+        height="120"
+        rx="32"
+        fill="#ffffff"
+        fillOpacity="0.22"
       />
-      <line
-        x1="192"
-        y1="40"
-        x2="40"
-        y2="192"
+      <rect
+        x="90"
+        y="90"
+        width="116"
+        height="116"
+        rx="30"
         fill="none"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="32"
+        stroke="#ffffff"
+        strokeOpacity="0.7"
+        strokeWidth="4"
       />
     </svg>
   ),

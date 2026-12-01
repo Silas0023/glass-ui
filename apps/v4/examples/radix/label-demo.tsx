@@ -1,5 +1,5 @@
-import { Checkbox } from "@/styles/radix-nova/ui/checkbox"
-import { Label } from "@/styles/radix-nova/ui/label"
+import { Checkbox } from "@/styles/radix-glass/ui/checkbox"
+import { Label } from "@/styles/radix-glass/ui/label"
 
 export default function LabelDemo() {
   return (

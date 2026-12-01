@@ -3,8 +3,8 @@ import {
   FieldContent,
   FieldDescription,
   FieldLabel,
-} from "@/styles/radix-nova/ui/field"
-import { Switch } from "@/styles/radix-nova/ui/switch"
+} from "@/styles/radix-glass/ui/field"
+import { Switch } from "@/styles/radix-glass/ui/switch"
 
 export function SwitchInvalid() {
   return (

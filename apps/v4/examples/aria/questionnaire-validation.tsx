@@ -10,7 +10,7 @@ import {
   CardContent,
   CardFooter,
   CardHeader,
-} from "@/styles/aria-nova/ui/card"
+} from "@/styles/aria-glass/ui/card"
 import {
   Questionnaire,
   QuestionnaireActions,
@@ -24,7 +24,7 @@ import {
   QuestionnaireProgress,
   QuestionnaireSubmit,
   QuestionnaireTitle,
-} from "@/styles/aria-nova/ui/questionnaire"
+} from "@/styles/aria-glass/ui/questionnaire"
 
 const items = [
   { name: "detail", required: true },

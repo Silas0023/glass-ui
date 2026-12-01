@@ -2,20 +2,20 @@ import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from "@/styles/aria-rhea/ui/avatar"
+} from "@/styles/aria-glass/ui/avatar"
 import {
   Bubble,
   BubbleContent,
   BubbleGroup,
   BubbleReactions,
-} from "@/styles/aria-rhea/ui/bubble"
-import { Marker, MarkerContent } from "@/styles/aria-rhea/ui/marker"
+} from "@/styles/aria-glass/ui/bubble"
+import { Marker, MarkerContent } from "@/styles/aria-glass/ui/marker"
 import {
   Message,
   MessageAvatar,
   MessageContent,
   MessageFooter,
-} from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/message"
 
 export function MessageDemo() {
   return (

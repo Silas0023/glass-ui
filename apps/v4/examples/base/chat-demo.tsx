@@ -20,30 +20,30 @@ import { motion, useReducedMotion } from "motion/react"
 import { createChat, getMessageText } from "@/lib/ai"
 import { MESSAGE_ANIMATIONS } from "@/lib/message-animations"
 import { Markdown } from "@/components/markdown"
-import { Bubble, BubbleContent } from "@/styles/base-rhea/ui/bubble"
-import { Button } from "@/styles/base-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
+import { Bubble, BubbleContent } from "@/styles/base-glass/ui/bubble"
+import { Button } from "@/styles/base-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/styles/base-rhea/ui/dropdown-menu"
+} from "@/styles/base-glass/ui/dropdown-menu"
 import {
   Empty,
   EmptyDescription,
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@/styles/base-rhea/ui/empty"
+} from "@/styles/base-glass/ui/empty"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupTextarea,
-} from "@/styles/base-rhea/ui/input-group"
-import { Message, MessageContent } from "@/styles/base-rhea/ui/message"
+} from "@/styles/base-glass/ui/input-group"
+import { Message, MessageContent } from "@/styles/base-glass/ui/message"
 import {
   MessageScroller,
   MessageScrollerButton,
@@ -51,12 +51,12 @@ import {
   MessageScrollerItem,
   MessageScrollerProvider,
   MessageScrollerViewport,
-} from "@/styles/base-rhea/ui/message-scroller"
+} from "@/styles/base-glass/ui/message-scroller"
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@/styles/base-rhea/ui/tooltip"
+} from "@/styles/base-glass/ui/tooltip"
 import {
   Trace,
   TraceCollapsible,
@@ -65,7 +65,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 type ChatMessage = UIMessage<
   unknown,

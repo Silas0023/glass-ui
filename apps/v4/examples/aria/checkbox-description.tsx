@@ -1,11 +1,11 @@
-import { Checkbox } from "@/styles/aria-nova/ui/checkbox"
+import { Checkbox } from "@/styles/aria-glass/ui/checkbox"
 import {
   Field,
   FieldContent,
   FieldDescription,
   FieldGroup,
   FieldLabel,
-} from "@/styles/aria-nova/ui/field"
+} from "@/styles/aria-glass/ui/field"
 
 export function CheckboxDescription() {
   return (

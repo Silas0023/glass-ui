@@ -7,7 +7,7 @@ import {
   CodeBlockCopyButton,
   CodeBlockHeader,
   CodeBlockTitle,
-} from "@/styles/base-rhea/ui/code-block"
+} from "@/styles/base-glass/ui/code-block"
 
 const command = "pnpm add ai @ai-sdk/react zod"
 

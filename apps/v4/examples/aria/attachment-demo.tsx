@@ -9,8 +9,8 @@ import {
   AttachmentGroup,
   AttachmentMedia,
   AttachmentTitle,
-} from "@/styles/aria-rhea/ui/attachment"
-import { Spinner } from "@/styles/aria-rhea/ui/spinner"
+} from "@/styles/aria-glass/ui/attachment"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 const images = [
   {

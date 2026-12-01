@@ -1,5 +1,5 @@
-import { Label } from "@/styles/radix-nova/ui/label"
-import { Switch } from "@/styles/radix-nova/ui/switch"
+import { Label } from "@/styles/radix-glass/ui/label"
+import { Switch } from "@/styles/radix-glass/ui/switch"
 
 export function SwitchDemo() {
   return (

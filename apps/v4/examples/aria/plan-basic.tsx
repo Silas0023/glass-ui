@@ -14,7 +14,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const steps: { title: string; status: "done" | "running" | "pending" }[] = [
   { title: "Install @base-ui/react", status: "done" },

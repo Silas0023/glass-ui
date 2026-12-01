@@ -20,7 +20,7 @@ When you run `shadcn search`, the CLI appends the search parameters to the
 catalog request:
 
 ```bash
-npx shadcn@latest search @acme --query button --limit 50
+npx glassui@latest search @acme --query button --limit 50
 ```
 
 ```txt
@@ -192,7 +192,7 @@ curl "https://acme.com/r/registry.json?q=button&limit=10"
 Then verify with the CLI:
 
 ```bash
-npx shadcn@latest search @acme --query button
+npx glassui@latest search @acme --query button
 ```
 
 To confirm server-side search is active, check that the response includes the

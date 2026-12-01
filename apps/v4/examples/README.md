@@ -23,7 +23,7 @@ examples
 
 ```tsx
 // examples/base/button-loading.tsx
-import { Button } from "@/styles/base-nova/ui/button"
+import { Button } from "@/styles/base-glass/ui/button"
 
 export function ButtonLoading() {
   return <Button disabled>Loading...</Button>
@@ -45,8 +45,8 @@ pnpm --filter=v4 registry:build
 ## Notes
 
 - Example files should be placed directly in `examples/base`, `examples/radix` or `examples/aria`, not in subdirectories.
-- Examples import from `@/styles/<base>-nova/*`, where `<base>` is `base`, `radix` or `aria`. For example, radix examples import from `@/styles/radix-nova/*`.
+- Examples import from `@/styles/<base>-nova/*`, where `<base>` is `base`, `radix` or `aria`. For example, radix examples import from `@/styles/radix-glass/*`.
 - Chat component examples (attachment, bubble, marker, message, message-scroller) import from `@/styles/<base>-rhea/*` instead.
-- The import style must match the `styleName` used in the MDX. Every style of a base resolves to the same `examples/<base>` file, so the imports decide what the preview renders while `styleName` decides which source `ComponentSource` shows. An example imported from `@/styles/base-rhea/*` must be referenced with `styleName="base-rhea"`.
+- The import style must match the `styleName` used in the MDX. Every style of a base resolves to the same `examples/<base>` file, so the imports decide what the preview renders while `styleName` decides which source `ComponentSource` shows. An example imported from `@/styles/base-glass/*` must be referenced with `styleName="base-rhea"`.
 - Both named exports and default exports are supported.
 - After adding or removing examples, run `pnpm --filter=v4 registry:build` to update the index.

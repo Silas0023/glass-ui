@@ -1,8 +1,8 @@
-import { Button } from "@/styles/aria-nova/ui/button"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   ButtonGroup,
   ButtonGroupSeparator,
-} from "@/styles/aria-nova/ui/button-group"
+} from "@/styles/aria-glass/ui/button-group"
 
 export default function ButtonGroupSeparatorDemo() {
   return (

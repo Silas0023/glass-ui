@@ -3,8 +3,8 @@ import {
   ItemContent,
   ItemMedia,
   ItemTitle,
-} from "@/styles/radix-nova/ui/item"
-import { Spinner } from "@/styles/radix-nova/ui/spinner"
+} from "@/styles/radix-glass/ui/item"
+import { Spinner } from "@/styles/radix-glass/ui/spinner"
 
 export function SpinnerDemo() {
   return (

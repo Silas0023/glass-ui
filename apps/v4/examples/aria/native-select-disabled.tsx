@@ -1,7 +1,7 @@
 import {
   NativeSelect,
   NativeSelectOption,
-} from "@/styles/aria-nova/ui/native-select"
+} from "@/styles/aria-glass/ui/native-select"
 
 export function NativeSelectDisabled() {
   return (

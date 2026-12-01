@@ -1,4 +1,4 @@
-import { Separator } from "@/styles/radix-nova/ui/separator"
+import { Separator } from "@/styles/radix-glass/ui/separator"
 
 export function SeparatorList() {
   return (

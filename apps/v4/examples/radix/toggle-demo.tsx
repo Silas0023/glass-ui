@@ -1,6 +1,6 @@
 import { BookmarkIcon } from "lucide-react"
 
-import { Toggle } from "@/styles/radix-nova/ui/toggle"
+import { Toggle } from "@/styles/radix-glass/ui/toggle"
 
 export function ToggleDemo() {
   return (

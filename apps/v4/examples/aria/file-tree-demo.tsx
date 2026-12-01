@@ -3,11 +3,11 @@
 import * as React from "react"
 import { ChevronRightIcon, FileIcon, FolderIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Collapsible,
   CollapsibleContent,
-} from "@/styles/aria-rhea/ui/collapsible"
+} from "@/styles/aria-glass/ui/collapsible"
 
 type FileNode =
   | { type: "file"; name: string; path: string }

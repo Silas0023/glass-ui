@@ -2,7 +2,7 @@ import {
   ResizableHandle,
   ResizablePanel,
   ResizablePanelGroup,
-} from "@/styles/aria-nova/ui/resizable"
+} from "@/styles/aria-glass/ui/resizable"
 
 export function ResizableVertical() {
   return (

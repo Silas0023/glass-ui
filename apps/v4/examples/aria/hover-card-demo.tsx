@@ -1,7 +1,7 @@
 "use client"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { HoverCard, HoverCardTrigger } from "@/styles/aria-nova/ui/hover-card"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { HoverCard, HoverCardTrigger } from "@/styles/aria-glass/ui/hover-card"
 
 export default function HoverCardDemo() {
   return (

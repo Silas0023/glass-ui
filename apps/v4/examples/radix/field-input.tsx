@@ -4,8 +4,8 @@ import {
   FieldGroup,
   FieldLabel,
   FieldSet,
-} from "@/styles/radix-nova/ui/field"
-import { Input } from "@/styles/radix-nova/ui/input"
+} from "@/styles/radix-glass/ui/field"
+import { Input } from "@/styles/radix-glass/ui/input"
 
 export default function FieldInput() {
   return (

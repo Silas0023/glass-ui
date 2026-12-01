@@ -1,4 +1,4 @@
-import { Separator } from "@/styles/aria-nova/ui/separator"
+import { Separator } from "@/styles/aria-glass/ui/separator"
 
 export function SeparatorVertical() {
   return (

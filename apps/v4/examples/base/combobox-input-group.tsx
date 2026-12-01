@@ -12,8 +12,8 @@ import {
   ComboboxItem,
   ComboboxLabel,
   ComboboxList,
-} from "@/styles/base-nova/ui/combobox"
-import { InputGroupAddon } from "@/styles/base-nova/ui/input-group"
+} from "@/styles/base-glass/ui/combobox"
+import { InputGroupAddon } from "@/styles/base-glass/ui/input-group"
 
 const timezones = [
   {

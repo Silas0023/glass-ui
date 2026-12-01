@@ -3,15 +3,15 @@
 import * as React from "react"
 import { ArrowUpIcon, PlusIcon } from "lucide-react"
 
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupTextarea,
-} from "@/styles/aria-rhea/ui/input-group"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/input-group"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 
 const suggestions = [
   "Add a dark mode toggle",

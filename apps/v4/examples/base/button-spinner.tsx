@@ -1,5 +1,5 @@
-import { Button } from "@/styles/base-nova/ui/button"
-import { Spinner } from "@/styles/base-nova/ui/spinner"
+import { Button } from "@/styles/base-glass/ui/button"
+import { Spinner } from "@/styles/base-glass/ui/spinner"
 
 export default function ButtonLoading() {
   return (

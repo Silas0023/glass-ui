@@ -1,7 +1,7 @@
 "use client"
 
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { HoverCard, HoverCardTrigger } from "@/styles/aria-rhea/ui/hover-card"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { HoverCard, HoverCardTrigger } from "@/styles/aria-glass/ui/hover-card"
 
 type Source = {
   url: string

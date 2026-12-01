@@ -4,7 +4,7 @@ import * as React from "react"
 import { ChevronDownIcon } from "lucide-react"
 
 import { useHighlightedCode } from "@/registry/bases/aria/hooks/use-highlighted-code"
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -14,7 +14,7 @@ import {
   CodeBlockHeader,
   CodeBlockLine,
   CodeBlockTitle,
-} from "@/styles/aria-rhea/ui/code-block"
+} from "@/styles/aria-glass/ui/code-block"
 
 const code = `"use client"
 

@@ -1,12 +1,12 @@
 export const siteConfig = {
-  name: "shadcn/ui",
-  url: "https://ui.shadcn.com",
-  ogImage: "https://ui.shadcn.com/og.jpg",
+  name: "glass-ui",
+  url: "https://glass-ui-kit.vercel.app",
+  ogImage: "https://glass-ui-kit.vercel.app/opengraph-image.png",
   description:
-    "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+    "Liquid glass components you copy into your app. Accessible, composable, and yours to customize. Built on shadcn/ui.",
   links: {
-    twitter: "https://twitter.com/shadcn",
-    github: "https://github.com/shadcn-ui/ui",
+    twitter: "https://github.com/Silas0023",
+    github: "https://github.com/Silas0023/glass-ui",
   },
   navItems: [
     {

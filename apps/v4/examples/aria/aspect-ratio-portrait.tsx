@@ -1,6 +1,6 @@
 import Image from "next/image"
 
-import { AspectRatio } from "@/styles/aria-nova/ui/aspect-ratio"
+import { AspectRatio } from "@/styles/aria-glass/ui/aspect-ratio"
 
 export function AspectRatioPortrait() {
   return (

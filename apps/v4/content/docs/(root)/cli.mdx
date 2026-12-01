@@ -12,7 +12,7 @@ Use the `init` command to initialize configuration and dependencies for an exist
 The `init` command installs dependencies, adds the `cn` util and configures CSS variables for the project.
 
 ```bash
-npx shadcn@latest init
+npx glassui@latest init
 ```
 
 **Options**
@@ -51,7 +51,7 @@ Options:
 The `create` command is an alias for `init`:
 
 ```bash
-npx shadcn@latest create
+npx glassui@latest create
 ```
 
 ---
@@ -61,7 +61,7 @@ npx shadcn@latest create
 Use the `add` command to add components and dependencies to your project.
 
 ```bash
-npx shadcn@latest add [component]
+npx glassui@latest add [component]
 ```
 
 **Options**
@@ -94,13 +94,13 @@ Options:
 Use the `apply` command to apply a preset to an existing project.
 
 ```bash
-npx shadcn@latest apply a2r6bw
+npx glassui@latest apply a2r6bw
 ```
 
 You can apply only the theme or fonts from a preset without reinstalling UI components:
 
 ```bash
-npx shadcn@latest apply a2r6bw --only theme
+npx glassui@latest apply a2r6bw --only theme
 ```
 
 Supported values for `--only` are `theme` and `font`.
@@ -131,7 +131,7 @@ Options:
 Use the `preset` command to inspect preset codes and resolve the preset for an existing project.
 
 ```bash
-npx shadcn@latest preset decode a2r6bw
+npx glassui@latest preset decode a2r6bw
 ```
 
 ### preset decode
@@ -139,7 +139,7 @@ npx shadcn@latest preset decode a2r6bw
 Use `preset decode` to decode a preset code.
 
 ```bash
-npx shadcn@latest preset decode a2r6bw
+npx glassui@latest preset decode a2r6bw
 ```
 
 **Options**
@@ -162,13 +162,13 @@ Options:
 Use `preset resolve` to resolve the preset from the current project.
 
 ```bash
-npx shadcn@latest preset resolve
+npx glassui@latest preset resolve
 ```
 
 The `preset info` command is an alias for `preset resolve`:
 
 ```bash
-npx shadcn@latest preset info
+npx glassui@latest preset info
 ```
 
 **Options**
@@ -189,7 +189,7 @@ Options:
 Use `preset url` to print the create URL for a preset code.
 
 ```bash
-npx shadcn@latest preset url a2r6bw
+npx glassui@latest preset url a2r6bw
 ```
 
 **Options**
@@ -211,7 +211,7 @@ Options:
 Use `preset open` to open a preset code in the browser.
 
 ```bash
-npx shadcn@latest preset open a2r6bw
+npx glassui@latest preset open a2r6bw
 ```
 
 **Options**
@@ -235,19 +235,19 @@ Options:
 Use the `view` command to view items from the registry before installing them.
 
 ```bash
-npx shadcn@latest view [item]
+npx glassui@latest view [item]
 ```
 
 You can view multiple items at once:
 
 ```bash
-npx shadcn@latest view button card dialog
+npx glassui@latest view button card dialog
 ```
 
 Or view items from namespaced registries:
 
 ```bash
-npx shadcn@latest view @acme/auth @v0/dashboard
+npx glassui@latest view @acme/auth @v0/dashboard
 ```
 
 **Options**
@@ -272,25 +272,25 @@ Options:
 Use the `search` command to search for items from registries.
 
 ```bash
-npx shadcn@latest search [registry]
+npx glassui@latest search [registry]
 ```
 
 You can search with a query:
 
 ```bash
-npx shadcn@latest search @shadcn -q "button"
+npx glassui@latest search @shadcn -q "button"
 ```
 
 Or search multiple registries at once:
 
 ```bash
-npx shadcn@latest search @shadcn @v0 @acme
+npx glassui@latest search @shadcn @v0 @acme
 ```
 
 The `list` command is an alias for `search`:
 
 ```bash
-npx shadcn@latest list @acme
+npx glassui@latest list @acme
 ```
 
 **Options**
@@ -319,7 +319,7 @@ Options:
 Use the `build` command to generate the registry JSON files.
 
 ```bash
-npx shadcn@latest build
+npx glassui@latest build
 ```
 
 This command reads the `registry.json` file and generates the registry JSON files in the `public/r` directory.
@@ -343,7 +343,7 @@ Options:
 To customize the output directory, use the `--output` option.
 
 ```bash
-npx shadcn@latest build --output ./public/registry
+npx glassui@latest build --output ./public/registry
 ```
 
 ---
@@ -353,7 +353,7 @@ npx shadcn@latest build --output ./public/registry
 Use the `docs` command to fetch documentation and API references for components.
 
 ```bash
-npx shadcn@latest docs [component]
+npx glassui@latest docs [component]
 ```
 
 **Options**
@@ -380,7 +380,7 @@ Options:
 Use the `info` command to get information about your project.
 
 ```bash
-npx shadcn@latest info
+npx glassui@latest info
 ```
 
 **Options**
@@ -403,7 +403,7 @@ Options:
 Use the `migrate` command to run migrations on your project.
 
 ```bash
-npx shadcn@latest migrate [migration]
+npx glassui@latest migrate [migration]
 ```
 
 **Available Migrations**
@@ -443,7 +443,7 @@ Options:
 The `cn` migration replaces `clsx`, `tailwind-merge` and `cnfast` with [`cn`](https://github.com/shadcn-ui/cn).
 
 ```bash
-npx shadcn@latest migrate cn
+npx glassui@latest migrate cn
 ```
 
 Unlike the other migrations, `migrate cn` does not require a `components.json` file. You can run it in any JavaScript or TypeScript package project using Tailwind CSS v4.
@@ -509,10 +509,10 @@ You can migrate a file, directory or glob pattern:
 
 ```bash
 # Migrate a specific file.
-npx shadcn@latest migrate cn src/lib/utils.ts
+npx glassui@latest migrate cn src/lib/utils.ts
 
 # Migrate files matching a glob pattern.
-npx shadcn@latest migrate cn "src/**/*.{ts,tsx}"
+npx glassui@latest migrate cn "src/**/*.{ts,tsx}"
 ```
 
 Scoped migrations install `cn` but keep `clsx`, `tailwind-merge` and `cnfast` in `package.json`, because files outside the selected path may still use them.
@@ -526,10 +526,10 @@ The command leaves unsupported imports unchanged and reports them for manual rev
 The `icons` migration moves your components from one icon library to another.
 
 ```bash
-npx shadcn@latest migrate icons
+npx glassui@latest migrate icons
 ```
 
-This will prompt you for the source and target libraries, rewrite icon imports and JSX usage in your `ui` directory, install the target library and update `iconLibrary` in your `components.json` so future `npx shadcn add` installs use the new library.
+This will prompt you for the source and target libraries, rewrite icon imports and JSX usage in your `ui` directory, install the target library and update `iconLibrary` in your `components.json` so future `npx glassui add` installs use the new library.
 
 The following libraries are supported: `lucide`, `tabler`, `hugeicons`, `phosphor`, `remixicon` and `radix` (legacy).
 
@@ -538,7 +538,7 @@ The following libraries are supported: `lucide`, `tabler`, `hugeicons`, `phospho
 Use `--from` and `--to` to skip the prompts:
 
 ```bash
-npx shadcn@latest migrate icons --from lucide --to phosphor --yes
+npx glassui@latest migrate icons --from lucide --to phosphor --yes
 ```
 
 **Migrate specific files**
@@ -547,10 +547,10 @@ You can migrate specific files or use glob patterns. Scoped runs do not update `
 
 ```bash
 # Migrate a specific file.
-npx shadcn@latest migrate icons src/components/ui/button.tsx --from lucide --to tabler
+npx glassui@latest migrate icons src/components/ui/button.tsx --from lucide --to tabler
 
 # Migrate files matching a glob pattern.
-npx shadcn@latest migrate icons "src/components/**" --from lucide --to tabler
+npx glassui@latest migrate icons "src/components/**" --from lucide --to tabler
 ```
 
 Icons without an equivalent in the target library are left untouched and reported at the end of the migration.
@@ -562,10 +562,10 @@ Icons without an equivalent in the target library are left untouched and reporte
 The `base-color` migration switches your theme from one base color to another.
 
 ```bash
-npx shadcn@latest migrate base-color
+npx glassui@latest migrate base-color
 ```
 
-This will prompt you for the source and target base colors, rewrite the theme CSS variables (the CSS file configured by `tailwind.css` in your `components.json`) and update `baseColor` so future `npx shadcn add` installs use the new base color.
+This will prompt you for the source and target base colors, rewrite the theme CSS variables (the CSS file configured by `tailwind.css` in your `components.json`) and update `baseColor` so future `npx glassui add` installs use the new base color.
 
 The following base colors are supported: `neutral`, `zinc`, `stone`, `mauve`, `olive`, `mist` and `taupe`.
 
@@ -574,7 +574,7 @@ The following base colors are supported: `neutral`, `zinc`, `stone`, `mauve`, `o
 Use `--to` to migrate from the current `baseColor` in your `components.json`, or pass both `--from` and `--to` explicitly.
 
 ```bash
-npx shadcn@latest migrate base-color --to zinc --yes
+npx glassui@latest migrate base-color --to zinc --yes
 ```
 
 Theme tokens that no longer match the source base color are left untouched and reported at the end of the migration.
@@ -586,7 +586,7 @@ Theme tokens that no longer match the source base color are left untouched and r
 The `rtl` migration transforms your components to support RTL (right-to-left) languages.
 
 ```bash
-npx shadcn@latest migrate rtl
+npx glassui@latest migrate rtl
 ```
 
 This will:
@@ -601,10 +601,10 @@ You can migrate specific files or use glob patterns:
 
 ```bash
 # Migrate a specific file
-npx shadcn@latest migrate rtl src/components/ui/button.tsx
+npx glassui@latest migrate rtl src/components/ui/button.tsx
 
 # Migrate files matching a glob pattern
-npx shadcn@latest migrate rtl "src/components/ui/**"
+npx glassui@latest migrate rtl "src/components/ui/**"
 ```
 
 If no path is provided, the migration will transform all files in your `ui` directory (from `components.json`).
@@ -616,7 +616,7 @@ If no path is provided, the migration will transform all files in your `ui` dire
 The `radix` migration updates your imports from individual `@radix-ui/react-*` packages to the unified `radix-ui` package.
 
 ```bash
-npx shadcn@latest migrate radix
+npx glassui@latest migrate radix
 ```
 
 This will:
@@ -643,10 +643,10 @@ You can migrate specific files or use glob patterns:
 
 ```bash
 # Migrate a specific file.
-npx shadcn@latest migrate radix src/components/ui/dialog.tsx
+npx glassui@latest migrate radix src/components/ui/dialog.tsx
 
 # Migrate files matching a glob pattern.
-npx shadcn@latest migrate radix "src/components/ui/**"
+npx glassui@latest migrate radix "src/components/ui/**"
 ```
 
 If no path is provided, the migration will transform all files in your `ui` directory (from `components.json`).
@@ -667,7 +667,7 @@ Use the `eject` command to inline `shadcn/tailwind.css` into your global CSS fil
 </Callout>
 
 ```bash
-npx shadcn@latest eject
+npx glassui@latest eject
 ```
 
 **Before**
@@ -720,7 +720,7 @@ npx shadcn@latest eject
 In a monorepo, run the command from the workspace that contains your `components.json` and global CSS file:
 
 ```bash
-npx shadcn@latest eject -c packages/ui
+npx glassui@latest eject -c packages/ui
 ```
 
 **Options**

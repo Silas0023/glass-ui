@@ -12,7 +12,7 @@ import { getShadcnRegistryIndex } from "@shadcn/registry/internal/registry/api"
 import { SHADCN_URL } from "@shadcn/registry/internal/registry/constants"
 import { Command } from "commander"
 
-const SHADCN_BASE_URL = "https://ui.shadcn.com"
+const SHADCN_BASE_URL = "https://glass-ui-kit.vercel.app"
 
 export const docs = new Command()
   .name("docs")

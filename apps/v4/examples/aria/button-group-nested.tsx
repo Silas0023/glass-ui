@@ -1,14 +1,14 @@
 import { AudioLinesIcon, PlusIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { ButtonGroup } from "@/styles/aria-nova/ui/button-group"
-import { Input } from "@/styles/aria-nova/ui/input"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { ButtonGroup } from "@/styles/aria-glass/ui/button-group"
+import { Input } from "@/styles/aria-glass/ui/input"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
-} from "@/styles/aria-nova/ui/input-group"
-import { Tooltip, TooltipTrigger } from "@/styles/aria-nova/ui/tooltip"
+} from "@/styles/aria-glass/ui/input-group"
+import { Tooltip, TooltipTrigger } from "@/styles/aria-glass/ui/tooltip"
 
 export function ButtonGroupNested() {
   return (

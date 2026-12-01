@@ -1,4 +1,4 @@
-import { Badge } from "@/styles/aria-nova/ui/badge"
+import { Badge } from "@/styles/aria-glass/ui/badge"
 
 export function BadgeVariants() {
   return (

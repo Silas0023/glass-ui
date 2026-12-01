@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="checkpoint-demo"
   previewClassName="h-auto"
 />
@@ -26,7 +26,7 @@ Checkpoint is built with the [Marker](/docs/components/aria/marker) and [Button]
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add marker button
+npx glassui@latest add marker button
 ```
 
 </TabsContent>
@@ -38,7 +38,7 @@ npx shadcn@latest add marker button
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add marker button
+npx glassui@latest add marker button
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -46,7 +46,7 @@ npx shadcn@latest add marker button
 <ComponentSource
   name="marker"
   title="components/ui/marker.tsx"
-  styleName="aria-rhea"
+  styleName="aria-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -113,7 +113,7 @@ Migrate components/ai-elements/checkpoint.tsx from AI SDK Elements to the shadcn
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add marker button
+1. Install the components: npx glassui@latest add marker button
 2. Read https://ui.shadcn.com/docs/ai-elements/aria/checkpoint.md and build Checkpoint the same way.
 3. Rebuild each part:
    - Checkpoint renders a Marker with variant="separator" and a MarkerContent, instead of a Separator.

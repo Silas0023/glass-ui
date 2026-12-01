@@ -1,4 +1,4 @@
-import { Skeleton } from "@/styles/aria-nova/ui/skeleton"
+import { Skeleton } from "@/styles/aria-glass/ui/skeleton"
 
 export function SkeletonAvatar() {
   return (

@@ -2,7 +2,7 @@ import {
   ResizableHandle,
   ResizablePanel,
   ResizablePanelGroup,
-} from "@/styles/radix-nova/ui/resizable"
+} from "@/styles/radix-glass/ui/resizable"
 
 export default function ResizableHandleDemo() {
   return (

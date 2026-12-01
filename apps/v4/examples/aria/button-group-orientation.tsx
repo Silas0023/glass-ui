@@ -1,7 +1,7 @@
 import { MinusIcon, PlusIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { ButtonGroup } from "@/styles/aria-nova/ui/button-group"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { ButtonGroup } from "@/styles/aria-glass/ui/button-group"
 
 export default function ButtonGroupOrientation() {
   return (

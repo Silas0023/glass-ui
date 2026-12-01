@@ -3,8 +3,8 @@ import {
   CardContent,
   CardFooter,
   CardHeader,
-} from "@/styles/base-rhea/ui/card"
-import { Skeleton } from "@/styles/base-rhea/ui/skeleton"
+} from "@/styles/base-glass/ui/card"
+import { Skeleton } from "@/styles/base-glass/ui/skeleton"
 
 export function AccountAccess() {
   return (

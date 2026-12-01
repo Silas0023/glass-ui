@@ -1,5 +1,5 @@
-import { Checkbox } from "@/styles/aria-nova/ui/checkbox"
-import { Field, FieldGroup, FieldLabel } from "@/styles/aria-nova/ui/field"
+import { Checkbox } from "@/styles/aria-glass/ui/checkbox"
+import { Field, FieldGroup, FieldLabel } from "@/styles/aria-glass/ui/field"
 
 export function CheckboxDisabled() {
   return (

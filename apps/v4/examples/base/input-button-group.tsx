@@ -1,7 +1,7 @@
-import { Button } from "@/styles/base-nova/ui/button"
-import { ButtonGroup } from "@/styles/base-nova/ui/button-group"
-import { Field, FieldLabel } from "@/styles/base-nova/ui/field"
-import { Input } from "@/styles/base-nova/ui/input"
+import { Button } from "@/styles/base-glass/ui/button"
+import { ButtonGroup } from "@/styles/base-glass/ui/button-group"
+import { Field, FieldLabel } from "@/styles/base-glass/ui/field"
+import { Input } from "@/styles/base-glass/ui/input"
 
 export function InputButtonGroup() {
   return (

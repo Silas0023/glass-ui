@@ -1,20 +1,20 @@
 import { BotIcon, ChevronDownIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { ButtonGroup } from "@/styles/aria-nova/ui/button-group"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { ButtonGroup } from "@/styles/aria-glass/ui/button-group"
 import {
   Field,
   FieldDescription,
   FieldLabel,
-} from "@/styles/aria-nova/ui/field"
+} from "@/styles/aria-glass/ui/field"
 import {
   Popover,
   PopoverDescription,
   PopoverHeader,
   PopoverTitle,
   PopoverTrigger,
-} from "@/styles/aria-nova/ui/popover"
-import { Textarea } from "@/styles/aria-nova/ui/textarea"
+} from "@/styles/aria-glass/ui/popover"
+import { Textarea } from "@/styles/aria-glass/ui/textarea"
 
 export default function ButtonGroupPopover() {
   return (

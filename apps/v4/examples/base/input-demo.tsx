@@ -2,8 +2,8 @@ import {
   Field,
   FieldDescription,
   FieldLabel,
-} from "@/styles/base-nova/ui/field"
-import { Input } from "@/styles/base-nova/ui/input"
+} from "@/styles/base-glass/ui/field"
+import { Input } from "@/styles/base-glass/ui/input"
 
 export function InputDemo() {
   return (

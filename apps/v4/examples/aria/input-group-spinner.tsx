@@ -5,8 +5,8 @@ import {
   InputGroupAddon,
   InputGroupInput,
   InputGroupText,
-} from "@/styles/aria-nova/ui/input-group"
-import { Spinner } from "@/styles/aria-nova/ui/spinner"
+} from "@/styles/aria-glass/ui/input-group"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export default function InputGroupSpinner() {
   return (

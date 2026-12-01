@@ -6,7 +6,7 @@ import {
   InputOTP,
   InputOTPGroup,
   InputOTPSlot,
-} from "@/styles/aria-nova/ui/input-otp"
+} from "@/styles/aria-glass/ui/input-otp"
 
 export default function InputOTPControlled() {
   const [value, setValue] = React.useState("")

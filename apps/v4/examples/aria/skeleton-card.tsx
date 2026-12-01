@@ -1,5 +1,5 @@
-import { Card, CardContent, CardHeader } from "@/styles/aria-nova/ui/card"
-import { Skeleton } from "@/styles/aria-nova/ui/skeleton"
+import { Card, CardContent, CardHeader } from "@/styles/aria-glass/ui/card"
+import { Skeleton } from "@/styles/aria-glass/ui/skeleton"
 
 export function SkeletonCard() {
   return (

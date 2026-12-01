@@ -1,5 +1,5 @@
-import { Calendar } from "@/styles/radix-nova/ui/calendar"
-import { Card, CardContent } from "@/styles/radix-nova/ui/card"
+import { Calendar } from "@/styles/radix-glass/ui/calendar"
+import { Card, CardContent } from "@/styles/radix-glass/ui/card"
 
 export function CalendarMultiple() {
   return (

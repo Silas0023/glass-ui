@@ -5,10 +5,10 @@ import type { UIDataTypes, UIMessage } from "ai"
 import { ChevronRightIcon, FileTextIcon } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/base-rhea/ui/bubble"
-import { Button } from "@/styles/base-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
-import { Message, MessageContent } from "@/styles/base-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/base-glass/ui/bubble"
+import { Button } from "@/styles/base-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
+import { Message, MessageContent } from "@/styles/base-glass/ui/message"
 import {
   Sheet,
   SheetContent,
@@ -16,13 +16,13 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@/styles/base-rhea/ui/sheet"
+} from "@/styles/base-glass/ui/sheet"
 import {
   Trace,
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 type ChatMessage = UIMessage<
   unknown,

@@ -10,8 +10,8 @@ import {
   ItemGroup,
   ItemMedia,
   ItemTitle,
-} from "@/styles/aria-nova/ui/item"
-import { Progress } from "@/styles/aria-nova/ui/progress"
+} from "@/styles/aria-glass/ui/item"
+import { Progress } from "@/styles/aria-glass/ui/progress"
 
 export function FileUploadList() {
   const files = React.useMemo(

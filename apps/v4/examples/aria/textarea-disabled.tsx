@@ -1,5 +1,5 @@
-import { Field, FieldLabel } from "@/styles/aria-nova/ui/field"
-import { Textarea } from "@/styles/aria-nova/ui/textarea"
+import { Field, FieldLabel } from "@/styles/aria-glass/ui/field"
+import { Textarea } from "@/styles/aria-glass/ui/textarea"
 
 export function TextareaDisabled() {
   return (

@@ -3,10 +3,10 @@
 import * as React from "react"
 import { getLocalTimeZone, type CalendarDate } from "@internationalized/date"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { Calendar } from "@/styles/aria-nova/ui/calendar"
-import { Field, FieldLabel } from "@/styles/aria-nova/ui/field"
-import { Popover, PopoverTrigger } from "@/styles/aria-nova/ui/popover"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Calendar } from "@/styles/aria-glass/ui/calendar"
+import { Field, FieldLabel } from "@/styles/aria-glass/ui/field"
+import { Popover, PopoverTrigger } from "@/styles/aria-glass/ui/popover"
 
 export function DatePickerSimple() {
   const [date, setDate] = React.useState<CalendarDate | null>(null)

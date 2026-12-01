@@ -11,16 +11,16 @@ import {
   FieldDescription,
   FieldGroup,
   FieldLabel,
-} from "@/styles/radix-nova/ui/field"
-import { Input } from "@/styles/radix-nova/ui/input"
+} from "@/styles/radix-glass/ui/field"
+import { Input } from "@/styles/radix-glass/ui/input"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupText,
   InputGroupTextarea,
-} from "@/styles/radix-nova/ui/input-group"
-import { Textarea } from "@/styles/radix-nova/ui/textarea"
+} from "@/styles/radix-glass/ui/input-group"
+import { Textarea } from "@/styles/radix-glass/ui/textarea"
 
 export function InputGroupTextareaExamples() {
   return (

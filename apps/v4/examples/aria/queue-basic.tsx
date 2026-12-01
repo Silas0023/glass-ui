@@ -13,7 +13,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const todos = [
   { title: "Write the migration guide", done: true },

@@ -1,5 +1,5 @@
-import { Field, FieldLabel } from "@/styles/aria-nova/ui/field"
-import { Switch } from "@/styles/aria-nova/ui/switch"
+import { Field, FieldLabel } from "@/styles/aria-glass/ui/field"
+import { Switch } from "@/styles/aria-glass/ui/switch"
 
 export function SwitchDisabled() {
   return (

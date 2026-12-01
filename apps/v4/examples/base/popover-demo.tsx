@@ -1,11 +1,11 @@
-import { Button } from "@/styles/base-nova/ui/button"
-import { Input } from "@/styles/base-nova/ui/input"
-import { Label } from "@/styles/base-nova/ui/label"
+import { Button } from "@/styles/base-glass/ui/button"
+import { Input } from "@/styles/base-glass/ui/input"
+import { Label } from "@/styles/base-glass/ui/label"
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/styles/base-nova/ui/popover"
+} from "@/styles/base-glass/ui/popover"
 
 export default function PopoverDemo() {
   return (

@@ -1,6 +1,6 @@
 import { CheckIcon, FlaskConicalIcon, XIcon } from "lucide-react"
 
-import { CodeBlock, CodeBlockContent } from "@/styles/aria-rhea/ui/code-block"
+import { CodeBlock, CodeBlockContent } from "@/styles/aria-glass/ui/code-block"
 import {
   Trace,
   TraceCollapsible,
@@ -9,7 +9,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const tests: { name: string; error?: string }[] = [
   { name: "formats a price in USD" },

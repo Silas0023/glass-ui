@@ -13,7 +13,7 @@ import {
   ComboboxList,
   ComboboxValue,
   useComboboxAnchor,
-} from "@/styles/radix-nova/ui/combobox"
+} from "@/styles/radix-glass/ui/combobox"
 
 const frameworks = [
   "Next.js",

@@ -1,6 +1,6 @@
-import { Badge } from "@/styles/aria-nova/ui/badge"
-import { Field, FieldLabel } from "@/styles/aria-nova/ui/field"
-import { Input } from "@/styles/aria-nova/ui/input"
+import { Badge } from "@/styles/aria-glass/ui/badge"
+import { Field, FieldLabel } from "@/styles/aria-glass/ui/field"
+import { Input } from "@/styles/aria-glass/ui/input"
 
 export function InputBadge() {
   return (

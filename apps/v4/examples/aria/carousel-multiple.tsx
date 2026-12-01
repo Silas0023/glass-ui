@@ -1,11 +1,11 @@
-import { Card, CardContent } from "@/styles/aria-nova/ui/card"
+import { Card, CardContent } from "@/styles/aria-glass/ui/card"
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/styles/aria-nova/ui/carousel"
+} from "@/styles/aria-glass/ui/carousel"
 
 export function CarouselMultiple() {
   return (

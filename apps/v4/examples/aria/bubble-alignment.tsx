@@ -1,4 +1,4 @@
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
 
 export function BubbleAlignmentDemo() {
   return (

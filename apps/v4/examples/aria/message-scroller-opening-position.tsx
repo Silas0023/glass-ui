@@ -2,8 +2,8 @@
 
 import * as React from "react"
 
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Card,
   CardContent,
@@ -11,8 +11,8 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@/styles/aria-rhea/ui/card"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/card"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 import {
   MessageScroller,
   MessageScrollerButton,
@@ -21,8 +21,8 @@ import {
   MessageScrollerProvider,
   MessageScrollerViewport,
   useMessageScroller,
-} from "@/styles/aria-rhea/ui/message-scroller"
-import { Tabs, TabsList, TabsTrigger } from "@/styles/aria-rhea/ui/tabs"
+} from "@/styles/aria-glass/ui/message-scroller"
+import { Tabs, TabsList, TabsTrigger } from "@/styles/aria-glass/ui/tabs"
 
 const messages = [
   {

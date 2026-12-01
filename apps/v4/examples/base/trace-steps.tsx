@@ -1,7 +1,7 @@
 import { ChevronRightIcon, FileTextIcon, SearchIcon } from "lucide-react"
 
-import { Badge } from "@/styles/base-rhea/ui/badge"
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
+import { Badge } from "@/styles/base-glass/ui/badge"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
 import {
   Trace,
   TraceCollapsible,
@@ -10,7 +10,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 export function TraceSteps() {
   return (

@@ -17,12 +17,12 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
   AlertDialogTrigger,
-} from "@/styles/base-rhea/ui/alert-dialog"
-import { Badge } from "@/styles/base-rhea/ui/badge"
-import { Button } from "@/styles/base-rhea/ui/button"
-import { ButtonGroup } from "@/styles/base-rhea/ui/button-group"
-import { Card, CardContent } from "@/styles/base-rhea/ui/card"
-import { Checkbox } from "@/styles/base-rhea/ui/checkbox"
+} from "@/styles/base-glass/ui/alert-dialog"
+import { Badge } from "@/styles/base-glass/ui/badge"
+import { Button } from "@/styles/base-glass/ui/button"
+import { ButtonGroup } from "@/styles/base-glass/ui/button-group"
+import { Card, CardContent } from "@/styles/base-glass/ui/card"
+import { Checkbox } from "@/styles/base-glass/ui/checkbox"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -31,23 +31,23 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/styles/base-rhea/ui/dropdown-menu"
-import { Field, FieldGroup } from "@/styles/base-rhea/ui/field"
+} from "@/styles/base-glass/ui/dropdown-menu"
+import { Field, FieldGroup } from "@/styles/base-glass/ui/field"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
   InputGroupText,
-} from "@/styles/base-rhea/ui/input-group"
-import { RadioGroup, RadioGroupItem } from "@/styles/base-rhea/ui/radio-group"
-import { Switch } from "@/styles/base-rhea/ui/switch"
+} from "@/styles/base-glass/ui/input-group"
+import { RadioGroup, RadioGroupItem } from "@/styles/base-glass/ui/radio-group"
+import { Switch } from "@/styles/base-glass/ui/switch"
 import {
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "@/styles/base-rhea/ui/tabs"
-import { Textarea } from "@/styles/base-rhea/ui/textarea"
+} from "@/styles/base-glass/ui/tabs"
+import { Textarea } from "@/styles/base-glass/ui/textarea"
 
 export function UIElements() {
   return (

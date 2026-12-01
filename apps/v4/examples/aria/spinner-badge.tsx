@@ -1,5 +1,5 @@
-import { Badge } from "@/styles/aria-nova/ui/badge"
-import { Spinner } from "@/styles/aria-nova/ui/spinner"
+import { Badge } from "@/styles/aria-glass/ui/badge"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export function SpinnerBadge() {
   return (

@@ -6,13 +6,13 @@ import {
   EmptyDescription,
   EmptyHeader,
   EmptyTitle,
-} from "@/styles/base-nova/ui/empty"
+} from "@/styles/base-glass/ui/empty"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
-} from "@/styles/base-nova/ui/input-group"
-import { Kbd } from "@/styles/base-nova/ui/kbd"
+} from "@/styles/base-glass/ui/input-group"
+import { Kbd } from "@/styles/base-glass/ui/kbd"
 
 export default function EmptyInputGroup() {
   return (

@@ -1,8 +1,8 @@
 "use client"
 
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { HoverCard, HoverCardTrigger } from "@/styles/aria-rhea/ui/hover-card"
-import { Progress } from "@/styles/aria-rhea/ui/progress"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { HoverCard, HoverCardTrigger } from "@/styles/aria-glass/ui/hover-card"
+import { Progress } from "@/styles/aria-glass/ui/progress"
 
 const usage = {
   input: 8420,

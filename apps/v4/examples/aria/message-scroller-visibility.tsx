@@ -3,16 +3,16 @@
 import { Button } from "react-aria-components"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
 import {
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/styles/aria-rhea/ui/card"
-import { HoverCard, HoverCardTrigger } from "@/styles/aria-rhea/ui/hover-card"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/card"
+import { HoverCard, HoverCardTrigger } from "@/styles/aria-glass/ui/hover-card"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 import {
   MessageScroller,
   MessageScrollerButton,
@@ -22,7 +22,7 @@ import {
   MessageScrollerViewport,
   useMessageScroller,
   useMessageScrollerVisibility,
-} from "@/styles/aria-rhea/ui/message-scroller"
+} from "@/styles/aria-glass/ui/message-scroller"
 
 const chat = createChat()
   .user("Review the incident handoff and tell me what to read first.", {

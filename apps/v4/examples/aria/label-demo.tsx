@@ -1,5 +1,5 @@
-import { Checkbox } from "@/styles/aria-nova/ui/checkbox"
-import { Label } from "@/styles/aria-nova/ui/label"
+import { Checkbox } from "@/styles/aria-glass/ui/checkbox"
+import { Label } from "@/styles/aria-glass/ui/label"
 
 export default function LabelDemo() {
   return (

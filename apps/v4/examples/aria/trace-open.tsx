@@ -3,8 +3,8 @@
 import * as React from "react"
 import { TerminalIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/aria-rhea/ui/code-block"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/aria-glass/ui/code-block"
 import {
   TraceCollapsible,
   TraceCollapsibleContent,
@@ -12,7 +12,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 export function TraceOpen() {
   const [open, setOpen] = React.useState(false)

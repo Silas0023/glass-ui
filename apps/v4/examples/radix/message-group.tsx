@@ -2,14 +2,14 @@ import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from "@/styles/radix-rhea/ui/avatar"
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
+} from "@/styles/radix-glass/ui/avatar"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
 import {
   Message,
   MessageAvatar,
   MessageContent,
   MessageGroup,
-} from "@/styles/radix-rhea/ui/message"
+} from "@/styles/radix-glass/ui/message"
 
 export function MessageGroupDemo() {
   return (

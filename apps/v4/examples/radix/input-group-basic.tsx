@@ -1,6 +1,6 @@
-import { Field, FieldGroup, FieldLabel } from "@/styles/radix-nova/ui/field"
-import { Input } from "@/styles/radix-nova/ui/input"
-import { InputGroup, InputGroupInput } from "@/styles/radix-nova/ui/input-group"
+import { Field, FieldGroup, FieldLabel } from "@/styles/radix-glass/ui/field"
+import { Input } from "@/styles/radix-glass/ui/input"
+import { InputGroup, InputGroupInput } from "@/styles/radix-glass/ui/input-group"
 
 export function InputGroupBasic() {
   return (

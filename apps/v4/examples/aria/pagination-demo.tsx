@@ -6,7 +6,7 @@ import {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "@/styles/aria-nova/ui/pagination"
+} from "@/styles/aria-glass/ui/pagination"
 
 export default function PaginationDemo() {
   return (

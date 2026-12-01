@@ -5,7 +5,7 @@ import {
   TerminalIcon,
 } from "lucide-react"
 
-import { CodeBlock, CodeBlockContent } from "@/styles/radix-rhea/ui/code-block"
+import { CodeBlock, CodeBlockContent } from "@/styles/radix-glass/ui/code-block"
 import {
   Trace,
   TraceCollapsible,
@@ -15,7 +15,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/radix-rhea/ui/trace"
+} from "@/styles/radix-glass/ui/trace"
 
 export function TraceTurn() {
   return (

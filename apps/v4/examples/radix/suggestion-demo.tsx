@@ -3,15 +3,15 @@
 import * as React from "react"
 import { ArrowUpIcon, PlusIcon } from "lucide-react"
 
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
-import { Button } from "@/styles/radix-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
+import { Button } from "@/styles/radix-glass/ui/button"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupButton,
   InputGroupTextarea,
-} from "@/styles/radix-rhea/ui/input-group"
-import { Message, MessageContent } from "@/styles/radix-rhea/ui/message"
+} from "@/styles/radix-glass/ui/input-group"
+import { Message, MessageContent } from "@/styles/radix-glass/ui/message"
 
 const suggestions = [
   "Add a dark mode toggle",

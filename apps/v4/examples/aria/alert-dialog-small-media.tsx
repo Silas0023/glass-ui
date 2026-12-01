@@ -10,8 +10,8 @@ import {
   AlertDialogMedia,
   AlertDialogTitle,
   AlertDialogTrigger,
-} from "@/styles/aria-nova/ui/alert-dialog"
-import { Button } from "@/styles/aria-nova/ui/button"
+} from "@/styles/aria-glass/ui/alert-dialog"
+import { Button } from "@/styles/aria-glass/ui/button"
 
 export function AlertDialogSmallWithMedia() {
   return (

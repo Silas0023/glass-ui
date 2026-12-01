@@ -12,7 +12,7 @@ import {
   ContextMenuItem,
   ContextMenuSeparator,
   ContextMenuTrigger,
-} from "@/styles/radix-nova/ui/context-menu"
+} from "@/styles/radix-glass/ui/context-menu"
 
 export function ContextMenuIcons() {
   return (

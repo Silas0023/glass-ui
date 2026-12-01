@@ -4,7 +4,7 @@ import * as React from "react"
 import { DownloadIcon, FileCodeIcon, WrapTextIcon } from "lucide-react"
 
 import { useHighlightedCode } from "@/registry/bases/base/hooks/use-highlighted-code"
-import { Button } from "@/styles/base-rhea/ui/button"
+import { Button } from "@/styles/base-glass/ui/button"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -13,7 +13,7 @@ import {
   CodeBlockHeader,
   CodeBlockLine,
   CodeBlockTitle,
-} from "@/styles/base-rhea/ui/code-block"
+} from "@/styles/base-glass/ui/code-block"
 
 const code = `import { streamText } from "ai"
 

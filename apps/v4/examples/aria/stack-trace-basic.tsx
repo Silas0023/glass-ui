@@ -8,7 +8,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const STACK = `TypeError: Cannot read properties of undefined (reading 'map')
     at UserList (app/components/user-list.tsx:15:23)

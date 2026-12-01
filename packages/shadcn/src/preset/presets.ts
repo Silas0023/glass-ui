@@ -202,7 +202,7 @@ export async function promptForPreset(options: {
       createUrl,
       followUp: `Then ${highlighter.info(
         "copy and run the command"
-      )} from ui.shadcn.com.`,
+      )} from glass-ui-kit.vercel.app.`,
     })
 
     process.exit(0)

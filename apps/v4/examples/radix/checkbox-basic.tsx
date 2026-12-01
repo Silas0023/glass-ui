@@ -1,5 +1,5 @@
-import { Checkbox } from "@/styles/radix-nova/ui/checkbox"
-import { Field, FieldGroup, FieldLabel } from "@/styles/radix-nova/ui/field"
+import { Checkbox } from "@/styles/radix-glass/ui/checkbox"
+import { Field, FieldGroup, FieldLabel } from "@/styles/radix-glass/ui/field"
 
 export function CheckboxBasic() {
   return (

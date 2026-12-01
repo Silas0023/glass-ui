@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="base-rhea"
+  styleName="base-glass"
   name="queue-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Queue is built with the [Trace](/docs/components/base/trace) component.
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace
+npx glassui@latest add trace
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible
+npx glassui@latest add collapsible
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="base-rhea"
+  styleName="base-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -129,7 +129,7 @@ import {
 A todo with a description is a `TraceCollapsible` that opens to show it. A todo without one stays a `TraceLine`.
 
 <ComponentPreview
-  styleName="base-rhea"
+  styleName="base-glass"
   name="queue-descriptions"
   previewClassName="h-auto"
 />
@@ -178,7 +178,7 @@ Migrate components/ai-elements/queue.tsx from AI SDK Elements to the shadcn/ui T
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install Trace: npx shadcn@latest add trace
+1. Install Trace: npx glassui@latest add trace
 2. Read https://ui.shadcn.com/docs/ai-elements/base/queue.md and build Queue the same way.
 3. Rebuild each part:
    - Queue renders a Trace.

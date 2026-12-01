@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-demo"
   previewClassName="h-auto"
 />
@@ -46,7 +46,7 @@ Every pattern below is a composition of `Trace` parts. See [AI Elements](/docs/a
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace
+npx glassui@latest add trace
 ```
 
 </TabsContent>
@@ -58,7 +58,7 @@ npx shadcn@latest add trace
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible
+npx glassui@latest add collapsible
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -66,7 +66,7 @@ npx shadcn@latest add collapsible
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="aria-rhea"
+  styleName="aria-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -166,7 +166,7 @@ Trace
 Use a `TraceLine` on its own for a step with no detail to show. It reads as plain text.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-static"
   previewClassName="h-auto"
 />
@@ -176,7 +176,7 @@ Use a `TraceLine` on its own for a step with no detail to show. It reads as plai
 Set `status` on `TraceLine` when a step is running, has failed or hasn't started yet.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-status"
   previewClassName="h-auto"
 />
@@ -193,7 +193,7 @@ Set `status` on `TraceLine` when a step is running, has failed or hasn't started
 Put secondary text such as a diff stat, a duration or a count in a `TraceDescription` after the `TraceTitle`. It does not truncate.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-description"
   previewClassName="h-auto"
 />
@@ -203,7 +203,7 @@ Put secondary text such as a diff stat, a duration or a count in a `TraceDescrip
 Wrap the line in a `TraceCollapsible` to show more detail when it expands. Put the `TraceLine` inside `TraceCollapsibleTrigger` and the detail in `TraceCollapsibleContent`.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-collapsible"
   previewClassName="h-auto"
 />
@@ -213,7 +213,7 @@ Wrap the line in a `TraceCollapsible` to show more detail when it expands. Put t
 Rows start closed. Use `defaultExpanded` on `TraceCollapsible` to start open, or `isExpanded` with `onExpandedChange` to control a row.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-open"
   previewClassName="h-auto"
 />
@@ -239,7 +239,7 @@ const [open, setOpen] = React.useState<boolean>()
 Wrap the `TraceLine` in an anchor. For a new tab, use an arrow-up-right icon and sr-only "(opens in a new tab)".
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-link"
   previewClassName="h-auto"
 />
@@ -263,7 +263,7 @@ Wrap the `TraceLine` in an anchor. For a new tab, use an arrow-up-right icon and
 Wrap the `TraceLine` in the dialog's trigger. The dialog owns its open state, Escape and focus return.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-dialog"
   previewClassName="h-auto"
 />
@@ -289,7 +289,7 @@ Wrap the `TraceLine` in the dialog's trigger. The dialog owns its open state, Es
 The same shape as the dialog. Popover works the same way. Drawer is a Base UI drawer, so its trigger wraps the line directly: `<Drawer><DrawerTrigger><TraceLine>…</TraceLine></DrawerTrigger><DrawerContent>…</DrawerContent></Drawer>`.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-sheet"
   previewClassName="h-auto"
 />
@@ -299,7 +299,7 @@ The same shape as the dialog. Popover works the same way. Drawer is a Base UI dr
 Put rows that sit next to each other in a `Trace`. It also styles any trigger or link that wraps a `TraceLine`.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-group"
   previewClassName="h-auto"
 />
@@ -309,7 +309,7 @@ Put rows that sit next to each other in a `Trace`. It also styles any trigger or
 A collapsible row whose detail is a `Trace` of link rows.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-sources"
   previewClassName="h-auto"
 />
@@ -321,7 +321,7 @@ See [Sources](/docs/ai-elements/aria/sources) for more examples.
 A chain of thought is a collapsible row with step rows inside. Set the parent's status and title from its children.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-steps"
   previewClassName="h-auto"
 />
@@ -333,7 +333,7 @@ See [Chain of Thought](/docs/ai-elements/aria/chain-of-thought) and [Task](/docs
 A commit is a collapsible row with a line for each changed file. Say what changed in the title, Added, Edited or Deleted, and put the line counts in the description. Each file opens its diff in a [Sheet](#sheet).
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-commit"
   previewClassName="h-auto"
 />
@@ -343,7 +343,7 @@ A commit is a collapsible row with a line for each changed file. Say what change
 Three levels: the turn, a summary, and the rows. Text between steps sits between two `Trace` lists.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-turn"
   previewClassName="h-auto"
 />
@@ -353,7 +353,7 @@ Three levels: the turn, a summary, and the rows. Text between steps sits between
 Render a `reasoning` part from the AI SDK. The row is a `TraceLine` until the first text arrives. See [Open State](#open-state).
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-thinking"
   previewClassName="h-auto"
 />
@@ -365,7 +365,7 @@ See [Reasoning](/docs/ai-elements/aria/reasoning) for more examples.
 Render tool parts from the AI SDK. Map the tool part as in [Tool](/docs/ai-elements/aria/tool#states).
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="trace-tool-calls"
   previewClassName="h-auto"
 />

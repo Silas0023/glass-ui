@@ -4,7 +4,7 @@ import {
   BreadcrumbLink,
   BreadcrumbList,
   BreadcrumbPage,
-} from "@/styles/aria-nova/ui/breadcrumb"
+} from "@/styles/aria-glass/ui/breadcrumb"
 
 export function BreadcrumbBasic() {
   return (

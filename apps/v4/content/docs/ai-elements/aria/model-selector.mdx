@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="model-selector-demo"
   previewClassName="h-auto"
 />
@@ -24,7 +24,7 @@ Model Selector is built with the [Dropdown Menu](/docs/components/aria/dropdown-
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add dropdown-menu input-group
+npx glassui@latest add dropdown-menu input-group
 ```
 
 </TabsContent>
@@ -36,7 +36,7 @@ npx shadcn@latest add dropdown-menu input-group
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add dropdown-menu input-group
+npx glassui@latest add dropdown-menu input-group
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -44,7 +44,7 @@ npx shadcn@latest add dropdown-menu input-group
 <ComponentSource
   name="dropdown-menu"
   title="components/ui/dropdown-menu.tsx"
-  styleName="aria-rhea"
+  styleName="aria-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -171,7 +171,7 @@ Migrate components/ai-elements/model-selector.tsx from AI SDK Elements to the sh
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install Dropdown Menu: npx shadcn@latest add dropdown-menu
+1. Install Dropdown Menu: npx glassui@latest add dropdown-menu
 2. Read https://ui.shadcn.com/docs/ai-elements/aria/model-selector.md and build Model Selector the same way.
 3. Rebuild each part:
    - ModelSelector renders a DropdownMenuTrigger, instead of a Dialog. ModelSelectorTrigger renders the Button inside it.

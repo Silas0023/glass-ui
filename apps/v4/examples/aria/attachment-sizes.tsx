@@ -6,7 +6,7 @@ import {
   AttachmentDescription,
   AttachmentMedia,
   AttachmentTitle,
-} from "@/styles/aria-rhea/ui/attachment"
+} from "@/styles/aria-glass/ui/attachment"
 
 export function AttachmentSizes() {
   return (

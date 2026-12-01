@@ -1,4 +1,4 @@
-import { Button } from "@/styles/base-nova/ui/button"
+import { Button } from "@/styles/base-glass/ui/button"
 import {
   Dialog,
   DialogClose,
@@ -8,10 +8,10 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@/styles/base-nova/ui/dialog"
-import { Field, FieldGroup } from "@/styles/base-nova/ui/field"
-import { Input } from "@/styles/base-nova/ui/input"
-import { Label } from "@/styles/base-nova/ui/label"
+} from "@/styles/base-glass/ui/dialog"
+import { Field, FieldGroup } from "@/styles/base-glass/ui/field"
+import { Input } from "@/styles/base-glass/ui/input"
+import { Label } from "@/styles/base-glass/ui/label"
 
 export function DialogDemo() {
   return (

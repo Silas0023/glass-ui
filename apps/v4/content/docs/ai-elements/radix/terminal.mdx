@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="terminal-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Terminal is built with the [Trace](/docs/components/radix/trace) and [Code Block
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace code-block
+npx glassui@latest add trace code-block
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace code-block
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible code-block
+npx glassui@latest add collapsible code-block
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible code-block
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="radix-rhea"
+  styleName="radix-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -101,7 +101,7 @@ import {
 A command that exits with any code other than `0` failed. Set `status="error"`.
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="terminal-error"
   previewClassName="h-auto"
 />
@@ -153,7 +153,7 @@ Migrate components/ai-elements/terminal.tsx from AI SDK Elements to the shadcn/u
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add trace code-block
+1. Install the components: npx glassui@latest add trace code-block
 2. Read https://ui.shadcn.com/docs/ai-elements/radix/terminal.md and build Terminal the same way.
 3. Rebuild each part:
    - Import CodeBlock and CodeBlockContent from @/components/ui/code-block, not from ./code-block.

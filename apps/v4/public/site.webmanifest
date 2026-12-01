@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "short_name": "",
+  "name": "glass-ui",
+  "short_name": "glass-ui",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

@@ -45,7 +45,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/styles/aria-nova/ui-rtl/table"
-import { buttonVariants } from "@/styles/aria-nova/ui/button"
+import { buttonVariants } from "@/styles/aria-glass/ui/button"
 
 const translations: Translations = {
   en: {

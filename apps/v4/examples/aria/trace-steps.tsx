@@ -1,7 +1,7 @@
 import { ChevronRightIcon, FileTextIcon, SearchIcon } from "lucide-react"
 
-import { Badge } from "@/styles/aria-rhea/ui/badge"
-import { CodeBlock, CodeBlockContent } from "@/styles/aria-rhea/ui/code-block"
+import { Badge } from "@/styles/aria-glass/ui/badge"
+import { CodeBlock, CodeBlockContent } from "@/styles/aria-glass/ui/code-block"
 import {
   Trace,
   TraceCollapsible,
@@ -10,7 +10,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 export function TraceSteps() {
   return (

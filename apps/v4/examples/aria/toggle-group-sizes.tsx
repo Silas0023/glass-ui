@@ -1,7 +1,7 @@
 import {
   ToggleGroup,
   ToggleGroupItem,
-} from "@/styles/aria-nova/ui/toggle-group"
+} from "@/styles/aria-glass/ui/toggle-group"
 
 export function ToggleGroupSizes() {
   return (

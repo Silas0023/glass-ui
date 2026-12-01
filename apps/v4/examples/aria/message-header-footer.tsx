@@ -1,10 +1,10 @@
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
 import {
   Message,
   MessageContent,
   MessageFooter,
   MessageHeader,
-} from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/message"
 
 export function MessageHeaderFooterDemo() {
   return (

@@ -1,12 +1,12 @@
 "use client"
 
-import { Button } from "@/styles/base-rhea/ui/button"
+import { Button } from "@/styles/base-glass/ui/button"
 import {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "@/styles/base-rhea/ui/hover-card"
-import { Progress } from "@/styles/base-rhea/ui/progress"
+} from "@/styles/base-glass/ui/hover-card"
+import { Progress } from "@/styles/base-glass/ui/progress"
 
 const usage = {
   input: 8420,

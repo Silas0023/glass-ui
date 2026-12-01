@@ -3,8 +3,8 @@ import {
   FieldContent,
   FieldDescription,
   FieldLabel,
-} from "@/styles/radix-nova/ui/field"
-import { RadioGroup, RadioGroupItem } from "@/styles/radix-nova/ui/radio-group"
+} from "@/styles/radix-glass/ui/field"
+import { RadioGroup, RadioGroupItem } from "@/styles/radix-glass/ui/radio-group"
 
 export function RadioGroupDescription() {
   return (

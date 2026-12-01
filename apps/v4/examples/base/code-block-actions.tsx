@@ -3,7 +3,7 @@
 import * as React from "react"
 import { DownloadIcon, TerminalIcon, WrapTextIcon } from "lucide-react"
 
-import { Button } from "@/styles/base-rhea/ui/button"
+import { Button } from "@/styles/base-glass/ui/button"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -11,7 +11,7 @@ import {
   CodeBlockCopyButton,
   CodeBlockHeader,
   CodeBlockTitle,
-} from "@/styles/base-rhea/ui/code-block"
+} from "@/styles/base-glass/ui/code-block"
 
 const output = `$ pnpm lint
 apps/web/components/message-list.tsx

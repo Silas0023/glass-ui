@@ -22,10 +22,10 @@ process.on("SIGTERM", () => process.exit(0))
 
 async function main() {
   const program = new Command()
-    .name("shadcn")
+    .name(process.env.CLI_NAME || "shadcn")
     .description("build your component library")
     .version(
-      packageJson.version || "1.0.0",
+      process.env.CLI_VERSION || packageJson.version || "1.0.0",
       "-v, --version",
       "display the version number"
     )

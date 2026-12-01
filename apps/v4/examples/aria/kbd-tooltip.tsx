@@ -1,7 +1,7 @@
-import { Button } from "@/styles/aria-nova/ui/button"
-import { ButtonGroup } from "@/styles/aria-nova/ui/button-group"
-import { Kbd, KbdGroup } from "@/styles/aria-nova/ui/kbd"
-import { Tooltip, TooltipTrigger } from "@/styles/aria-nova/ui/tooltip"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { ButtonGroup } from "@/styles/aria-glass/ui/button-group"
+import { Kbd, KbdGroup } from "@/styles/aria-glass/ui/kbd"
+import { Tooltip, TooltipTrigger } from "@/styles/aria-glass/ui/tooltip"
 
 export default function KbdTooltip() {
   return (

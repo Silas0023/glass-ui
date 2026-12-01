@@ -2,7 +2,7 @@
 
 import * as React from "react"
 
-import { Button } from "@/styles/aria-nova/ui/button"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Card,
   CardAction,
@@ -11,13 +11,13 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@/styles/aria-nova/ui/card"
-import { Input } from "@/styles/aria-nova/ui/input"
-import { Label } from "@/styles/aria-nova/ui/label"
+} from "@/styles/aria-glass/ui/card"
+import { Input } from "@/styles/aria-glass/ui/input"
+import { Label } from "@/styles/aria-glass/ui/label"
 import {
   ToggleGroup,
   ToggleGroupItem,
-} from "@/styles/aria-nova/ui/toggle-group"
+} from "@/styles/aria-glass/ui/toggle-group"
 
 const spacingOptions = [
   {

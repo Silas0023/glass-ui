@@ -1,4 +1,4 @@
-import { CodeBlock, CodeBlockContent } from "@/styles/aria-rhea/ui/code-block"
+import { CodeBlock, CodeBlockContent } from "@/styles/aria-glass/ui/code-block"
 
 const output = `$ pnpm build
 > next build

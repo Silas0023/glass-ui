@@ -2,8 +2,8 @@ import {
   Marker,
   MarkerContent,
   MarkerIcon,
-} from "@/styles/radix-rhea/ui/marker"
-import { Spinner } from "@/styles/radix-rhea/ui/spinner"
+} from "@/styles/radix-glass/ui/marker"
+import { Spinner } from "@/styles/radix-glass/ui/spinner"
 
 export function ShimmerMarker() {
   return (

@@ -1,5 +1,5 @@
-import { Calendar } from "@/styles/base-nova/ui/calendar"
-import { Card, CardContent } from "@/styles/base-nova/ui/card"
+import { Calendar } from "@/styles/base-glass/ui/calendar"
+import { Card, CardContent } from "@/styles/base-glass/ui/card"
 
 export function CalendarMultiple() {
   return (

@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="chat-demo"
   className="rounded-[34px] sm:rounded-4xl"
   previewClassName="h-auto theme-blue p-4 min-[480px]:p-8 min-[560px]:p-10 sm:px-10 sm:pt-16 sm:pb-8"
@@ -27,7 +27,7 @@ Chat is built with the [Message Scroller](/docs/components/radix/message-scrolle
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add message-scroller message bubble input-group
+npx glassui@latest add message-scroller message bubble input-group
 ```
 
 </TabsContent>
@@ -39,7 +39,7 @@ npx shadcn@latest add message-scroller message bubble input-group
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add message-scroller message bubble input-group
+npx glassui@latest add message-scroller message bubble input-group
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -47,7 +47,7 @@ npx shadcn@latest add message-scroller message bubble input-group
 <ComponentSource
   name="message-scroller"
   title="components/ui/message-scroller.tsx"
-  styleName="radix-rhea"
+  styleName="radix-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -117,7 +117,7 @@ Migrate components/ai-elements/conversation.tsx from AI SDK Elements to the shad
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install Message Scroller: npx shadcn@latest add message-scroller
+1. Install Message Scroller: npx glassui@latest add message-scroller
 2. Read https://ui.shadcn.com/docs/ai-elements/radix/chat.md and build Chat the same way.
 3. Rebuild each part:
    - Conversation renders a MessageScrollerProvider with autoScroll and a MessageScroller, instead of StickToBottom.

@@ -3,8 +3,8 @@
 import * as React from "react"
 import { TerminalIcon } from "lucide-react"
 
-import { Button } from "@/styles/base-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
+import { Button } from "@/styles/base-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
 import {
   TraceCollapsible,
   TraceCollapsibleContent,
@@ -12,7 +12,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 export function TraceOpen() {
   const [open, setOpen] = React.useState(false)

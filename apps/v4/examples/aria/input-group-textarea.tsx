@@ -11,7 +11,7 @@ import {
   InputGroupButton,
   InputGroupText,
   InputGroupTextarea,
-} from "@/styles/aria-nova/ui/input-group"
+} from "@/styles/aria-glass/ui/input-group"
 
 export default function InputGroupTextareaExample() {
   return (

@@ -27,7 +27,7 @@ import {
   ZoomOutIcon,
 } from "lucide-react"
 
-import { Button } from "@/styles/radix-nova/ui/button"
+import { Button } from "@/styles/radix-glass/ui/button"
 import {
   Command,
   CommandDialog,
@@ -38,7 +38,7 @@ import {
   CommandList,
   CommandSeparator,
   CommandShortcut,
-} from "@/styles/radix-nova/ui/command"
+} from "@/styles/radix-glass/ui/command"
 
 export function CommandManyItems() {
   const [open, setOpen] = React.useState(false)

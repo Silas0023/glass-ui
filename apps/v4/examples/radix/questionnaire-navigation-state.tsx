@@ -17,7 +17,7 @@ import {
   QuestionnaireProgress,
   QuestionnaireSubmit,
   QuestionnaireTitle,
-} from "@/styles/radix-nova/ui/questionnaire"
+} from "@/styles/radix-glass/ui/questionnaire"
 
 const items = [
   { name: "permission", required: true },

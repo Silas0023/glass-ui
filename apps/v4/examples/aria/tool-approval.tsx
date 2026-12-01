@@ -10,8 +10,8 @@ import {
 import { CircleCheckIcon, LoaderCircleIcon, TerminalIcon } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
 import {
   Item,
   ItemActions,
@@ -19,8 +19,8 @@ import {
   ItemDescription,
   ItemMedia,
   ItemTitle,
-} from "@/styles/aria-rhea/ui/item"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/item"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 import {
   Trace,
   TraceCollapsible,
@@ -29,7 +29,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 type ChatMessage = UIMessage<
   unknown,

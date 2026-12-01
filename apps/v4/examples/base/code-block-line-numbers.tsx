@@ -1,4 +1,4 @@
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
 
 const code = `{
   "name": "chat",

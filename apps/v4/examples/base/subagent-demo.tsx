@@ -10,10 +10,10 @@ import {
 } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/base-rhea/ui/bubble"
-import { Button } from "@/styles/base-rhea/ui/button"
-import { CodeBlock, CodeBlockContent } from "@/styles/base-rhea/ui/code-block"
-import { Message, MessageContent } from "@/styles/base-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/base-glass/ui/bubble"
+import { Button } from "@/styles/base-glass/ui/button"
+import { CodeBlock, CodeBlockContent } from "@/styles/base-glass/ui/code-block"
+import { Message, MessageContent } from "@/styles/base-glass/ui/message"
 import {
   Trace,
   TraceCollapsible,
@@ -22,7 +22,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 type SubagentMessage = UIMessage<
   unknown,

@@ -5,10 +5,10 @@ import { useChat } from "@ai-sdk/react"
 import type { UIMessage } from "ai"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/base-rhea/ui/bubble"
-import { Button } from "@/styles/base-rhea/ui/button"
-import { Marker, MarkerContent } from "@/styles/base-rhea/ui/marker"
-import { Message, MessageContent } from "@/styles/base-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/base-glass/ui/bubble"
+import { Button } from "@/styles/base-glass/ui/button"
+import { Marker, MarkerContent } from "@/styles/base-glass/ui/marker"
+import { Message, MessageContent } from "@/styles/base-glass/ui/message"
 
 type ChatMessage = UIMessage<
   unknown,

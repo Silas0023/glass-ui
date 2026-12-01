@@ -1,6 +1,6 @@
 import { BookmarkIcon } from "lucide-react"
 
-import { Toggle } from "@/styles/aria-nova/ui/toggle"
+import { Toggle } from "@/styles/aria-glass/ui/toggle"
 
 export function ToggleDemo() {
   return (

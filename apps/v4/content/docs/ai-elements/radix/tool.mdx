@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="tool-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Tool is built with the [Trace](/docs/components/radix/trace) and [Code Block](/d
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace code-block
+npx glassui@latest add trace code-block
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace code-block
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible code-block
+npx glassui@latest add collapsible code-block
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible code-block
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="radix-rhea"
+  styleName="radix-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -101,7 +101,7 @@ import {
 Trace does not read tool parts. Map each part's `state` to a `status` and a title.
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="tool-states"
   previewClassName="h-auto"
 />
@@ -192,7 +192,7 @@ A tool that runs on the client stays `input-available` after the chat stops unti
 For long output, wrap the `TraceLine` in a `SheetTrigger` and show the output in the sheet.
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="tool-sheet"
   previewClassName="h-auto"
 />
@@ -204,7 +204,7 @@ See [Trace](/docs/components/radix/trace#dialog).
 A pending approval is a question for the person, not a step the agent took, so it sits outside `Trace` as an `Item`. Once the person answers, the tool goes back to being a line. See [Confirmation](/docs/ai-elements/radix/confirmation).
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="tool-approval"
   previewClassName="h-auto"
 />
@@ -254,7 +254,7 @@ Migrate components/ai-elements/tool.tsx from AI SDK Elements to the shadcn/ui Tr
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add trace code-block
+1. Install the components: npx glassui@latest add trace code-block
 2. Read https://ui.shadcn.com/docs/ai-elements/radix/tool.md and build Tool the same way.
 3. Rebuild each part:
    - Import CodeBlock and CodeBlockContent from @/components/ui/code-block, not from ./code-block.

@@ -10,9 +10,9 @@ import {
   AttachmentDescription,
   AttachmentMedia,
   AttachmentTitle,
-} from "@/styles/radix-rhea/ui/attachment"
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
-import { Message, MessageContent } from "@/styles/radix-rhea/ui/message"
+} from "@/styles/radix-glass/ui/attachment"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
+import { Message, MessageContent } from "@/styles/radix-glass/ui/message"
 
 export function MessageAttachmentDemo() {
   return (

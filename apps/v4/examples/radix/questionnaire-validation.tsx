@@ -10,7 +10,7 @@ import {
   CardContent,
   CardFooter,
   CardHeader,
-} from "@/styles/radix-nova/ui/card"
+} from "@/styles/radix-glass/ui/card"
 import {
   Questionnaire,
   QuestionnaireActions,
@@ -24,7 +24,7 @@ import {
   QuestionnaireProgress,
   QuestionnaireSubmit,
   QuestionnaireTitle,
-} from "@/styles/radix-nova/ui/questionnaire"
+} from "@/styles/radix-glass/ui/questionnaire"
 
 const items = [
   { name: "detail", required: true },

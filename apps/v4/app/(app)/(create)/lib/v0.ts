@@ -330,7 +330,7 @@ function buildPackageJson(dependencies: string[]) {
   for (const dep of dependencies) {
     const atIndex = dep.lastIndexOf("@")
     if (atIndex > 0) {
-      // Has version: e.g. "shadcn@latest".
+      // Has version: e.g. "glassui@latest".
       baseDependencies[dep.slice(0, atIndex)] = dep.slice(atIndex + 1)
     } else {
       baseDependencies[dep] = "latest"

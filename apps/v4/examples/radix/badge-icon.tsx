@@ -1,6 +1,6 @@
 import { BadgeCheck, BookmarkIcon } from "lucide-react"
 
-import { Badge } from "@/styles/radix-nova/ui/badge"
+import { Badge } from "@/styles/radix-glass/ui/badge"
 
 export function BadgeWithIconLeft() {
   return (

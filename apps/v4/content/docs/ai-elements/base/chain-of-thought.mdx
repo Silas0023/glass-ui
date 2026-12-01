@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="base-rhea"
+  styleName="base-glass"
   name="chain-of-thought-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Chain of Thought is built with the [Trace](/docs/components/base/trace), [Code B
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace code-block badge
+npx glassui@latest add trace code-block badge
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace code-block badge
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible code-block badge
+npx glassui@latest add collapsible code-block badge
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible code-block badge
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="base-rhea"
+  styleName="base-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -175,7 +175,7 @@ Migrate components/ai-elements/chain-of-thought.tsx from AI SDK Elements to the 
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add trace badge
+1. Install the components: npx glassui@latest add trace badge
 2. Read https://ui.shadcn.com/docs/ai-elements/base/chain-of-thought.md and build Chain of Thought the same way.
 3. Rebuild each part:
    - ChainOfThought renders a Trace with a TraceCollapsible. Pass open, defaultOpen and onOpenChange to the TraceCollapsible.

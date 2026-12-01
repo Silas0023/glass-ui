@@ -59,29 +59,34 @@ export async function GET(request: Request) {
             width={48}
             height={48}
           >
-            <rect width="256" height="256" fill="none"></rect>
-            <line
-              x1="208"
-              y1="128"
-              x2="128"
-              y2="208"
+            <defs>
+              <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stopColor="#7aa7ff" />
+                <stop offset="0.55" stopColor="#b78cff" />
+                <stop offset="1" stopColor="#ff8fb3" />
+              </linearGradient>
+            </defs>
+            <circle cx="96" cy="96" r="60" fill="url(#orb)" />
+            <rect
+              x="88"
+              y="88"
+              width="120"
+              height="120"
+              rx="32"
+              fill="#ffffff"
+              fillOpacity="0.22"
+            />
+            <rect
+              x="90"
+              y="90"
+              width="116"
+              height="116"
+              rx="30"
               fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="32"
-            ></line>
-            <line
-              x1="192"
-              y1="40"
-              x2="40"
-              y2="192"
-              fill="none"
-              stroke="currentColor"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="32"
-            ></line>
+              stroke="#ffffff"
+              strokeOpacity="0.7"
+              strokeWidth="4"
+            />
           </svg>
         </div>
         <div tw="flex flex-col absolute w-[896px] justify-center inset-32">

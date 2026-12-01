@@ -12,8 +12,8 @@ import {
   ComboboxItem,
   ComboboxLabel,
   ComboboxList,
-} from "@/styles/aria-nova/ui/combobox"
-import { InputGroupAddon } from "@/styles/aria-nova/ui/input-group"
+} from "@/styles/aria-glass/ui/combobox"
+import { InputGroupAddon } from "@/styles/aria-glass/ui/input-group"
 
 const timezones = [
   {

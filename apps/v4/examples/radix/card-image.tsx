@@ -1,5 +1,5 @@
-import { Badge } from "@/styles/radix-nova/ui/badge"
-import { Button } from "@/styles/radix-nova/ui/button"
+import { Badge } from "@/styles/radix-glass/ui/badge"
+import { Button } from "@/styles/radix-glass/ui/button"
 import {
   Card,
   CardAction,
@@ -7,7 +7,7 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@/styles/radix-nova/ui/card"
+} from "@/styles/radix-glass/ui/card"
 
 export function CardImage() {
   return (

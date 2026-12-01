@@ -1,6 +1,6 @@
 import { Markdown } from "@/components/markdown"
-import { Bubble, BubbleContent } from "@/styles/radix-rhea/ui/bubble"
-import { Message, MessageContent } from "@/styles/radix-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/radix-glass/ui/bubble"
+import { Message, MessageContent } from "@/styles/radix-glass/ui/message"
 
 const response = `Here's how to render markdown in a message:
 

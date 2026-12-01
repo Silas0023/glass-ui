@@ -3,8 +3,8 @@ import {
   ItemContent,
   ItemMedia,
   ItemTitle,
-} from "@/styles/aria-nova/ui/item"
-import { Spinner } from "@/styles/aria-nova/ui/spinner"
+} from "@/styles/aria-glass/ui/item"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export function SpinnerDemo() {
   return (

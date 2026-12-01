@@ -6,13 +6,13 @@ import {
   EmptyDescription,
   EmptyHeader,
   EmptyTitle,
-} from "@/styles/radix-nova/ui/empty"
+} from "@/styles/radix-glass/ui/empty"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
-} from "@/styles/radix-nova/ui/input-group"
-import { Kbd } from "@/styles/radix-nova/ui/kbd"
+} from "@/styles/radix-glass/ui/input-group"
+import { Kbd } from "@/styles/radix-glass/ui/kbd"
 
 export default function EmptyInputGroup() {
   return (

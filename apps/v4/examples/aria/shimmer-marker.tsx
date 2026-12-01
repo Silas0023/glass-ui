@@ -1,5 +1,5 @@
-import { Marker, MarkerContent, MarkerIcon } from "@/styles/aria-rhea/ui/marker"
-import { Spinner } from "@/styles/aria-rhea/ui/spinner"
+import { Marker, MarkerContent, MarkerIcon } from "@/styles/aria-glass/ui/marker"
+import { Spinner } from "@/styles/aria-glass/ui/spinner"
 
 export function ShimmerMarker() {
   return (

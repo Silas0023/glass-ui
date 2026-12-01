@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="test-results-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Test Results is built with the [Trace](/docs/components/aria/trace) and [Code Bl
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace code-block
+npx glassui@latest add trace code-block
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace code-block
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible code-block
+npx glassui@latest add collapsible code-block
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible code-block
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="aria-rhea"
+  styleName="aria-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -121,7 +121,7 @@ import {
 Group tests by file. Each suite is a collapsible line with a `Trace` of its tests. Open the suites that have a failure.
 
 <ComponentPreview
-  styleName="aria-rhea"
+  styleName="aria-glass"
   name="test-results-suites"
   previewClassName="h-auto"
 />
@@ -176,7 +176,7 @@ Migrate components/ai-elements/test-results.tsx from AI SDK Elements to the shad
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add trace code-block
+1. Install the components: npx glassui@latest add trace code-block
 2. Read https://ui.shadcn.com/docs/ai-elements/aria/test-results.md and build Test Results the same way.
 3. Rebuild each part:
    - Import CodeBlock and CodeBlockContent from @/components/ui/code-block, not from ./code-block.

@@ -1,5 +1,5 @@
-import { Button } from "@/styles/aria-nova/ui/button"
-import { Popover, PopoverTrigger } from "@/styles/aria-nova/ui/popover"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Popover, PopoverTrigger } from "@/styles/aria-glass/ui/popover"
 
 export function PopoverAlignments() {
   return (

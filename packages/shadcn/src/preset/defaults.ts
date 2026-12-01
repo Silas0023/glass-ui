@@ -1,6 +1,21 @@
 import type { PresetConfig } from "@shadcn/registry/internal/preset/preset"
 
 export const DEFAULT_PRESETS = {
+  glass: {
+    title: "Glass",
+    description: "Lucide / Inter",
+    style: "glass",
+    baseColor: "neutral",
+    theme: "neutral",
+    chartColor: "neutral",
+    iconLibrary: "lucide",
+    font: "inter",
+    fontHeading: "inherit",
+    menuAccent: "subtle",
+    menuColor: "default",
+    radius: "default",
+    rtl: false,
+  },
   nova: {
     title: "Nova",
     description: "Lucide / Geist",
@@ -110,21 +125,6 @@ export const DEFAULT_PRESETS = {
     title: "Rhea",
     description: "Lucide / Inter",
     style: "rhea",
-    baseColor: "neutral",
-    theme: "neutral",
-    chartColor: "neutral",
-    iconLibrary: "lucide",
-    font: "inter",
-    fontHeading: "inherit",
-    menuAccent: "subtle",
-    menuColor: "default",
-    radius: "default",
-    rtl: false,
-  },
-  glass: {
-    title: "Glass",
-    description: "Lucide / Inter",
-    style: "glass",
     baseColor: "neutral",
     theme: "neutral",
     chartColor: "neutral",

@@ -3,8 +3,8 @@ import {
   FieldContent,
   FieldDescription,
   FieldLabel,
-} from "@/styles/aria-nova/ui/field"
-import { RadioGroup, RadioGroupItem } from "@/styles/aria-nova/ui/radio-group"
+} from "@/styles/aria-glass/ui/field"
+import { RadioGroup, RadioGroupItem } from "@/styles/aria-glass/ui/radio-group"
 
 export function RadioGroupDescription() {
   return (

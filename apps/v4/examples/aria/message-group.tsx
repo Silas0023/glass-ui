@@ -2,14 +2,14 @@ import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from "@/styles/aria-rhea/ui/avatar"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
+} from "@/styles/aria-glass/ui/avatar"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
 import {
   Message,
   MessageAvatar,
   MessageContent,
   MessageGroup,
-} from "@/styles/aria-rhea/ui/message"
+} from "@/styles/aria-glass/ui/message"
 
 export function MessageGroupDemo() {
   return (

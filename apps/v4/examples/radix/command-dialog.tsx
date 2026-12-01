@@ -19,7 +19,7 @@ import {
   CommandList,
   CommandSeparator,
   CommandShortcut,
-} from "@/styles/radix-nova/ui/command"
+} from "@/styles/radix-glass/ui/command"
 
 export function CommandDialogDemo() {
   const [open, setOpen] = React.useState(false)

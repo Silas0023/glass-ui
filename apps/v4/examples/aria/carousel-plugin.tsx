@@ -3,14 +3,14 @@
 import * as React from "react"
 import Autoplay from "embla-carousel-autoplay"
 
-import { Card, CardContent } from "@/styles/aria-nova/ui/card"
+import { Card, CardContent } from "@/styles/aria-glass/ui/card"
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/styles/aria-nova/ui/carousel"
+} from "@/styles/aria-glass/ui/carousel"
 
 export default function CarouselPlugin() {
   const plugin = React.useRef(

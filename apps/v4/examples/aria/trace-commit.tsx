@@ -12,14 +12,14 @@ import {
   CodeBlock,
   CodeBlockContent,
   CodeBlockLine,
-} from "@/styles/aria-rhea/ui/code-block"
+} from "@/styles/aria-glass/ui/code-block"
 import {
   Sheet,
   SheetDescription,
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@/styles/aria-rhea/ui/sheet"
+} from "@/styles/aria-glass/ui/sheet"
 import {
   Trace,
   TraceCollapsible,
@@ -29,7 +29,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const files = [
   {

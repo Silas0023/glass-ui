@@ -2,7 +2,7 @@ import {
   CodeBlock,
   CodeBlockContent,
   CodeBlockLine,
-} from "@/styles/aria-rhea/ui/code-block"
+} from "@/styles/aria-glass/ui/code-block"
 
 const code = `export default {
   experimental: {

@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="context-demo"
   previewClassName="h-auto"
 />
@@ -26,7 +26,7 @@ Context is built with the [Hover Card](/docs/components/radix/hover-card) and [P
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add hover-card progress
+npx glassui@latest add hover-card progress
 ```
 
 </TabsContent>
@@ -38,7 +38,7 @@ npx shadcn@latest add hover-card progress
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add hover-card progress
+npx glassui@latest add hover-card progress
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -46,7 +46,7 @@ npx shadcn@latest add hover-card progress
 <ComponentSource
   name="hover-card"
   title="components/ui/hover-card.tsx"
-  styleName="radix-rhea"
+  styleName="radix-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -109,7 +109,7 @@ Migrate components/ai-elements/context.tsx from AI SDK Elements to the shadcn/ui
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install the components: npx shadcn@latest add hover-card progress button
+1. Install the components: npx glassui@latest add hover-card progress button
 2. Read https://ui.shadcn.com/docs/ai-elements/radix/context.md and build Context the same way.
 3. Rebuild each part:
    - Context renders a HoverCard with openDelay and closeDelay. Keep usedTokens, maxTokens, usage and modelId in its context.

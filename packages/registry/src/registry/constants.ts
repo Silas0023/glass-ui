@@ -3,7 +3,7 @@ import { registryConfigSchema } from "@/src/registry/schema"
 import { z } from "zod"
 
 export const REGISTRY_URL =
-  process.env.REGISTRY_URL ?? "https://ui.shadcn.com/r"
+  process.env.REGISTRY_URL ?? "https://glass-ui-kit.vercel.app/r"
 
 export const SHADCN_URL = REGISTRY_URL.replace(/\/r\/?$/, "")
 

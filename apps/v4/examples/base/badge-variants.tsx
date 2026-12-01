@@ -1,4 +1,4 @@
-import { Badge } from "@/styles/base-nova/ui/badge"
+import { Badge } from "@/styles/base-glass/ui/badge"
 
 export function BadgeVariants() {
   return (

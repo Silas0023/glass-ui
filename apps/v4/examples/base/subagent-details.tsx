@@ -1,6 +1,6 @@
 import { CircleCheckIcon } from "lucide-react"
 
-import { Badge } from "@/styles/base-rhea/ui/badge"
+import { Badge } from "@/styles/base-glass/ui/badge"
 import {
   Trace,
   TraceCollapsible,
@@ -10,7 +10,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/base-rhea/ui/trace"
+} from "@/styles/base-glass/ui/trace"
 
 export function SubagentDetails() {
   return (

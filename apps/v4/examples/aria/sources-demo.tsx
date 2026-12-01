@@ -5,9 +5,9 @@ import type { UIMessage } from "ai"
 import { ArrowUpRightIcon, GlobeIcon } from "lucide-react"
 
 import { createChat, getMessageText } from "@/lib/ai"
-import { Bubble, BubbleContent } from "@/styles/aria-rhea/ui/bubble"
-import { Button } from "@/styles/aria-rhea/ui/button"
-import { Message, MessageContent } from "@/styles/aria-rhea/ui/message"
+import { Bubble, BubbleContent } from "@/styles/aria-glass/ui/bubble"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Message, MessageContent } from "@/styles/aria-glass/ui/message"
 import {
   Trace,
   TraceCollapsible,
@@ -16,7 +16,7 @@ import {
   TraceIcon,
   TraceLine,
   TraceTitle,
-} from "@/styles/aria-rhea/ui/trace"
+} from "@/styles/aria-glass/ui/trace"
 
 const chat = createChat()
   .user("How do I start an Astro project with pnpm?")

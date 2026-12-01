@@ -4,8 +4,8 @@ import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
-} from "@/styles/aria-nova/ui/input-group"
-import { Kbd } from "@/styles/aria-nova/ui/kbd"
+} from "@/styles/aria-glass/ui/input-group"
+import { Kbd } from "@/styles/aria-glass/ui/kbd"
 
 export function InputGroupKbd() {
   return (

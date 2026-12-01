@@ -1,12 +1,12 @@
 "use client"
 
-import { Button } from "@/styles/radix-rhea/ui/button"
+import { Button } from "@/styles/radix-glass/ui/button"
 import {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "@/styles/radix-rhea/ui/hover-card"
-import { Progress } from "@/styles/radix-rhea/ui/progress"
+} from "@/styles/radix-glass/ui/hover-card"
+import { Progress } from "@/styles/radix-glass/ui/progress"
 
 const usage = {
   input: 8420,

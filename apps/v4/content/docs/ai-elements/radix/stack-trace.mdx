@@ -6,7 +6,7 @@ component: true
 ---
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="stack-trace-demo"
   previewClassName="h-auto"
 />
@@ -28,7 +28,7 @@ Stack Trace is built with the [Trace](/docs/components/radix/trace) and [Code Bl
 <TabsContent value="cli">
 
 ```bash
-npx shadcn@latest add trace code-block
+npx glassui@latest add trace code-block
 ```
 
 </TabsContent>
@@ -40,7 +40,7 @@ npx shadcn@latest add trace code-block
 <Step>Install the required shadcn/ui dependencies:</Step>
 
 ```bash
-npx shadcn@latest add collapsible code-block
+npx glassui@latest add collapsible code-block
 ```
 
 <Step>Copy and paste the following code into your project.</Step>
@@ -48,7 +48,7 @@ npx shadcn@latest add collapsible code-block
 <ComponentSource
   name="trace"
   title="components/ui/trace.tsx"
-  styleName="radix-rhea"
+  styleName="radix-glass"
 />
 
 <Step>Update the import paths to match your project setup.</Step>
@@ -114,7 +114,7 @@ The title truncates, so repeat the full error at the top of the content. Frames 
 Turn your own frames into links that open the file at the line. Fold the framework frames into a collapsible line of their own, so the frames you can fix come first.
 
 <ComponentPreview
-  styleName="radix-rhea"
+  styleName="radix-glass"
   name="stack-trace-frames"
   previewClassName="h-auto"
 />
@@ -153,7 +153,7 @@ Migrate components/ai-elements/stack-trace.tsx from AI SDK Elements to the shadc
 
 Keep every export, with the same name and props, so the code that imports it keeps working. Only change how each part renders.
 
-1. Install Trace: npx shadcn@latest add trace
+1. Install Trace: npx glassui@latest add trace
 2. Read https://ui.shadcn.com/docs/ai-elements/radix/stack-trace.md and build Stack Trace the same way.
 3. Rebuild each part:
    - StackTrace renders a Trace with a TraceCollapsible. Keep trace, open, defaultOpen, onOpenChange and onFilePathClick, and the parsing.

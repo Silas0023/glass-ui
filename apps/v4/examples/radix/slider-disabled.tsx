@@ -1,4 +1,4 @@
-import { Slider } from "@/styles/radix-nova/ui/slider"
+import { Slider } from "@/styles/radix-glass/ui/slider"
 
 export function SliderDisabled() {
   return (

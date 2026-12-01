@@ -1,13 +1,13 @@
 import { ChevronRightIcon, FileIcon, FolderIcon } from "lucide-react"
 
-import { Button } from "@/styles/aria-nova/ui/button"
-import { Card, CardContent, CardHeader } from "@/styles/aria-nova/ui/card"
+import { Button } from "@/styles/aria-glass/ui/button"
+import { Card, CardContent, CardHeader } from "@/styles/aria-glass/ui/card"
 import {
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
-} from "@/styles/aria-nova/ui/collapsible"
-import { Tabs, TabsList, TabsTrigger } from "@/styles/aria-nova/ui/tabs"
+} from "@/styles/aria-glass/ui/collapsible"
+import { Tabs, TabsList, TabsTrigger } from "@/styles/aria-glass/ui/tabs"
 
 type FileTreeItem = { name: string } | { name: string; items: FileTreeItem[] }
 
